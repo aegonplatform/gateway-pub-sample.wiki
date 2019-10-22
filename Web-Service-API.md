@@ -29,20 +29,14 @@ Todos os dados recebidos sao do formato JSON.
 
 ## Web Service API Reference    
 
-| Resource  | Description  | Supported HTTPS Method  | Endpoint  |
+| Recurso  | Descricao  | HTTPS Method  | Endpoint  |
 |---|---|---|---|
-|[Alerts](Alerts-Resource)   |Provide methods to manipulate alerts   |PUT, POST, GET, DELETE   |/alerts   |
-|[Audit](Audit-Resource)   |Provides methods to examine audit history information for data objects    |GET   |/audit   |
-|[Authentication](Authentication-Resource)   |Provides methods to authenticate users   |POST, GET   |/auth   |
-|[Annotation](Annotation-Resource)   |Provides methods to query annotations   |GET   |/annotations   |
-|[Batches](Batches-Resource)   |Provides methods to manipulate batches   |GET, DELETE   |/batches   |
-|[Collection](Collection-Resource)   |Provides methods to collect annotation events and metric data   |PUT, POST, GET, DELETE   |/collection   |
-|[Dashboards](Dashboard-Resource)   |Provides methods to manipulate dashboards   |PUT, POST, GET, DELETE   |/dashboards   |
-|[Discover](Discover-Resource)   |Provides methods to discovery resources   |GET   |/discover   |
-|[History](History-Resource)      |Provides methods to examine object history details   |GET   |/history   |
-|[Management](Management-Resource)   |Provides methods to manage the services   |PUT, GET   |/management   |
-|[Metrics](Metrics-Resource)   |Provides methods to query and transform metrics   |GET   |/metrics   |
-|[Namespaces](Namespace-Resource)   |Provides methods to manipulate namespaces   |PUT, POST, GET   |/namespaces   |
-|[Users](Users-Resource)   |Provides methods to manipulate users   |PUT, POST, GET   |/users   |
+|[Novo endereco deposito por Moeda](getnewaddress)   |Solicita novo endereco deposito   |GET   |/deposits/getnewaddress   |
+|[Novo endereco Compra AegonCash](getnewaegonaddress)   |Solicita novo endereco de deposito de Aegon Cash   |GET   |/deposits/getnewaegonaddress   |
+|[Busca detalhe de transacao](deposits-gettransaction)   |Busca dados de uma transacao por ID   |GET   |/deposits/gettransaction/{txid}   |
+|[Busca depositos por endereco](deposits-gettransactionbyaddress)   |Busca transacoes associadas a um endereco   |GET   |/deposits/gettransactionbyaddress/{address}   |
+|[Novo solicitacao de saque](createwithdrawal)   |Cria nova solicitacao de saque   |GET   |/withdrawals/createwithdrawal   |
+|[Busca detalhe de transacao](withdrawals-gettransaction)   |Busca dados de uma transacao de saque por ID   |GET   |/withdrawals/gettransaction/{txid}   |
+|[Busca saques por endereco](withdrawals-gettransactionbyaddress)   |Busca transacoes associadas a um endereco   |GET   |/withdrawals/gettransactionbyaddress/{address}   |
 
 
