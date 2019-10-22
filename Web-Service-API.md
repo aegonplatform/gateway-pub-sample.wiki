@@ -31,13 +31,7 @@ Todos os dados recebidos sao do formato JSON.
 
 | Recurso  | Descricao  | HTTPS Method  | Endpoint  |
 |---|---|---|---|
-|[Novo endereco deposito por Moeda](deposits-getnewaddress)   |Solicita novo endereco deposito   |GET   |/deposits/getnewaddress   |
-|[Novo endereco Compra AegonCash](deposits-getnewaegonaddress)   |Solicita novo endereco de deposito de Aegon Cash   |GET   |/deposits/getnewaegonaddress   |
-|[Busca detalhe de transacao](deposits-gettransaction)   |Busca dados de uma transacao por ID   |GET   |/deposits/gettransaction/{txid}   |
-|[Busca depositos por endereco](deposits-gettransactionbyaddress)   |Busca transacoes associadas a um endereco   |GET   |/deposits/gettransactionbyaddress/{address}   |
-|[Novo solicitacao de saque](withdrawals-createwithdrawal)   |Cria nova solicitacao de saque   |GET   |/withdrawals/createwithdrawal   |
-|[Busca detalhe de transacao](withdrawals-gettransaction)   |Busca dados de uma transacao de saque por ID   |GET   |/withdrawals/gettransaction/{txid}   |
-|[Busca saques por endereco](withdrawals-gettransactionbyaddress)   |Busca transacoes associadas a um endereco   |GET   |/withdrawals/gettransactionbyaddress/{address}   |
-|[Lista Taxas por moeda](fees-list)   |Lista taxas por moeda   |GET   |/fees/list   |
-|[Notificacao por webhook](webhooks-notify)   |Notificacao por webhook   |GET   |/webhooks/notify   |
-
+|[Depositos](deposit-api)   |API para manipulacao de DEPOSITOS   |GET   |/deposits   |
+|[Saques](withdrawal-api)   |API para manipulacao de SAQUES   |GET   |/withdrawals   |
+|[WebHooks](webhook-api)   |API para manipulacao de WEBHOOKS   |GET   |/webhooks   |
+|[Fee](fee-api)   |API para manipulacao de FEE   |GET   |/fees   |
