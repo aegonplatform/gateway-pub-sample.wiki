@@ -11,5 +11,6 @@ Eh utilizado a tecnologia de webhooks que entrega ao seu sistema parametros que 
 
 **Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema devera tratar caso o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
 
-![Deposit flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/deposit_flow.png)
+Gateway tambem fornece API para que o seu sistema faca chamadas REST para verificacao de um endereco ou transacao caso necessario.
 
+![Deposit flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/deposit_flow.png)
