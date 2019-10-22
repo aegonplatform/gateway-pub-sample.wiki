@@ -2,31 +2,30 @@
 ***
 
 # Web Service API    
-Our web service API provides users with fast and reliable access to Aegon data. You can use the Aegon Web Service API to retrieve and manage Aegon content.
+Nossa plataforma oferece servicos RESTful para acesso rapido, facil e seguro aos dados da Aegon Gateway. Voce pode usar estas APIs para interagir e gerenciar conteudos dentro do Aegon Gateway. 
 
+### Solicitacoes/Requests    
+Baseados em principios simples de REST, nossos servicoes de API recebem e retornam metadados em formato JSON.
 
-### Requests    
-Based on simple REST principles, our web service API endpoints return metadata in JSON format.    
-
-List of available endpoints: `http://<base_url>/help` 
-
-Detailed endpoint help: `http://<base_url>/<endpoint>/help`      
-
+Lista de endpoints disponiveis: `http://<base_url>/explorer` 
 
 
 |Verb   |Description   |
 |---|---|
-|GET   |Used for retrieving resources   |
-|POST   |Used for creating resources   |  
-|PUT   |Used for changing and replacing resources   |
-|DELETE   |Used for deleting resources   |      
+|GET   |Usado para retornar dados   |
+|POST   |Usado para criar dados   |  
+|PUT   |Usado para modificar dados existentes   |
+|DELETE   |Usado para apagar dados   |      
 
-> **NOTE:** If you are posting data from the command line (with curl, for example), be sure to encapsulate the payload with single quotes.
+> **Assinatura de Request:** A comunicacao com a API do AegonGateway utiliza uma assinatura criada por meio de um par de chaves secretas e de acesso, onde voce ira calcular o ```payload``` e o GatewayPlatform fara o mesmo, garantindo que a mensagem/request enviada por voce seja calculada e identica ao que o Gateway calculara, evitando que algum individuo tente se passar por voce.
 
-### Responses   
-All data is received as a JSON object. The Web API [Data Model](Data Model) provides a description of all retrievable objects. 
+> **Obs:** Se voce esta enviando data via linha de comando (como curl, por exemplo), tenha certeza de enviar a string entre aspas simples.
 
-> **NOTE:** A 401 error usually indicates an expired token. See [Authentication](Authentication) for more information.
+
+### Respostas/Responses   
+Todos os dados recebidos sao do formato JSON. 
+
+> **Obs:** Erro ```401``` normalmente indica um token expirado ou invalido. 
 
 ## Web Service API Reference    
 
