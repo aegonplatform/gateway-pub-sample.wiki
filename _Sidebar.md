@@ -13,8 +13,8 @@
 [Other | Outros](Namespaces)     
 
 ## [Restful Service API](Web-Service-API)  
-   * [/deposits](deposit-api)
-   * [/withdrawals](withdrawal-api)     
+   * [/deposits](Deposit-API)
+   * [/withdrawals](Withdrawal-API)     
    * [/webhooks](webhook-api)
    * [/fees](fee-api)
 ## [Code Snippet | Exemplos](UI-and-Code-Examples)  
