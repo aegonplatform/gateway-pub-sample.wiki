@@ -1,1 +1,8 @@
-Welcome to the gateway-pub-sample wiki!
+<p align="center">
+  <img alt="Aegon Logo" width="80" src="https://avatars1.githubusercontent.com/u/50140594?s=200&v=4" /> <br />
+  <h1 align="center">Bem vindo ao Aegon Gateway.</h1>
+</p>
+
+Aegon Gateway eh uma plataforma de pagamento/recebimento de cryptomoedas diretamente da sua carteira, ou seja, os seus crypto-ativos ficam em sua posse a todo momento, nao havendo necessidade de enviar ou receber para intermediarios economizando em taxas de blockchain e trazendo a seguranca para voce.
+
+Nossa plataforma fica instalada em sua VPS/Datacenter e interage com o seu sistema em ambiente seguro.
