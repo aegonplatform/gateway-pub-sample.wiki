@@ -14,19 +14,17 @@
 
 ## [Restful Service API](Web-Service-API)  
 #### Deposits | Depositos
-   * [/deposits/getnewaddress](Alerts-Resource)
-   * [/deposits/getnewaegonaddress](Alerts-Resource)
-   * [/deposits/gettransaction/{txid}](Alerts-Resource)
-   * [/deposits/gettransactionbyaddress/{address}](Alerts-Resource)
-   * [/deposits/getnewaddress](Alerts-Resource)
-   * [/deposits/getnewaddress](Alerts-Resource)
+   * [/deposits/getnewaddress](deposits-getnewaddress)
+   * [/deposits/getnewaegonaddress](deposits-getnewaegonaddress)
+   * [/deposits/gettransaction/{txid}](deposits-gettransaction)
+   * [/deposits/gettransactionbyaddress/{address}](deposits-gettransactionbyaddress)
 #### Withdrawls | Saques
-   * [/withdrawals/createwithdrawal](Annotation-Resource)     
-   * [/withdrawals/gettransaction/{txid}](Audit-Resource)
-   * [/withdrawals/gettransactionbyaddress/{address}](Authentication-Resource)
+   * [/withdrawals/createwithdrawal](withdrawals-createwithdrawal)     
+   * [/withdrawals/gettransaction/{txid}](withdrawals-gettransaction)
+   * [/withdrawals/gettransactionbyaddress/{address}](withdrawals-gettransactionbyaddress)
 #### Utils | Utilitarios
-   * [/webhooks/notify](Batches-Resource)
-   * [/fees/list](Collection-Resource)
+   * [/webhooks/notify](webhooks-notify)
+   * [/fees/list](fees-list)
 ## [Code Snippet | Exemplos](UI-and-Code-Examples)  
   [PHP](Alert)       
   [NodeJS](Alert)       
