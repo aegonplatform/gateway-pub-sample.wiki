@@ -16,6 +16,6 @@
    * [/webhooks](Webhook-API)
    * [/fees](Fee-API)
 ## [Exemplos](Code-Examples)  
-## [Gerenciamento Carteira](Wallet-Management)    
+## [Wallets/Carteiras](Wallet-Management)    
   [BTC Core](Wallet-Management-BTC)       
   [Aegon Cash](Wallet-Management-AegonCash)       
