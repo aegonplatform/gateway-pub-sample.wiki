@@ -17,7 +17,7 @@
    * [/withdrawals](Withdrawal-API)     
    * [/webhooks](Webhook-API)
    * [/fees](Fee-API)
-## [Code Snippet | Exemplos](UI-and-Code-Examples)  
+## [Exemplos](UI-and-Code-Examples)  
   [PHP](Alert)       
   [NodeJS](Alert)       
 
