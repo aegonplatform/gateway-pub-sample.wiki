@@ -22,6 +22,10 @@ Assim que o seu sistema faz uma solicitacao de saque para o gateway, esta passa 
 
 Caso seja necessario aprovacao, seja por limite, ou valor muito alto, o gateway solicita aprovacao da solicitacao de saque, que deve ser aprovado por 2 ou mais aprovadores, uma vez aprovados, **serao pagos na proxima janela**.
 
+Eh utilizado a tecnologia de webhooks que entrega ao seu sistema parametros que identiicam a transacao bem como os dados da transacao.
+
+Gateway tambem fornece API para que o seu sistema faca chamadas REST para verificacao de um endereco ou transacao caso necessario.
+
 ![Withdraw Flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/withdraw-system.png)
 
 ***
