@@ -17,9 +17,7 @@
    * [/withdrawals](Withdrawal-API)     
    * [/webhooks](Webhook-API)
    * [/fees](Fee-API)
-## [Exemplos](UI-and-Code-Examples)  
-  [PHP](Alert)       
-  [NodeJS](Alert)       
+## [UI e Codigo / Exemplos](UI-and-Code-Examples)  
 
 ## [Wallet Management | Gerenciamento Carteira](Data-Model)    
   [BTC Core](Alert)       
