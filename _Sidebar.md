@@ -3,7 +3,6 @@
 [Inicio](Home)  
 [Como comecar](Getting-Started)   
 [Fluxo do processo](Flow)   
-
 ## [Guia Usuario](User-Guide)     
 [Operacional](Dashboard-Operational)         
 [Financeiro](Dashboard-Finance)     
@@ -11,14 +10,12 @@
 [Configuracoes](Dashboard-Configuration)    
 [Seguranca](Dashboard-Security)    
 [Outros](Dashboard-Others)     
-
 ## [Restful Service API](Web-Service-API)  
    * [/deposits](Deposit-API)
    * [/withdrawals](Withdrawal-API)     
    * [/webhooks](Webhook-API)
    * [/fees](Fee-API)
 ## [Exemplos](Code-Examples)  
-
 ## [Gerenciamento Carteira](Wallet-Management)    
   [BTC Core](Wallet-Management-BTC)       
   [Aegon Cash](Wallet-Management-AegonCash)       
