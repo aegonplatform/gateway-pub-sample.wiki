@@ -5,12 +5,12 @@
 [Process Flow | Fluxo do processo](Flow)   
 
 ## [User Guide | Guia Usuario](User-Guide)     
-[Alerts](Alerts)         
-[Annotations](Annotations)     
-[Dashboards](Dashboards)        
-[Metrics](Metrics)    
-[Histograms](Histograms)    
-[Namespaces](Namespaces)     
+[Operational | Operacional](Alerts)         
+[Finance | Financeiro](Annotations)     
+[Aegon Cash UI](Dashboards)        
+[Config | Configuracoes](Metrics)    
+[Security | Seguranca](Histograms)    
+[Other | Outros](Namespaces)     
 
 ## [Restful Service API](Web-Service-API)  
 #### Deposits | Depositos
@@ -27,7 +27,9 @@
 #### Utils | Utilitarios
    * [/webhooks/notify](Batches-Resource)
    * [/fees/list](Collection-Resource)
-## [UI and Code Examples](UI-and-Code-Examples)  
+## [Code Snippet | Exemplos](UI-and-Code-Examples)  
+  [PHP](Alert)       
+  [NodeJS](Alert)       
 
 ## [Wallet Management | Gerenciamento Carteira](Data-Model)    
   [BTC Core](Alert)       
