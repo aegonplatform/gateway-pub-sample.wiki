@@ -13,57 +13,22 @@
 [Namespaces](Namespaces)     
 
 ## [Restful Service API](Web-Service-API)  
-### Deposits
+#### Deposits | Depositos
+   * [/deposits/getnewaddress](Alerts-Resource)
+   * [/deposits/getnewaegonaddress](Alerts-Resource)
+   * [/deposits/gettransaction/{txid}](Alerts-Resource)
+   * [/deposits/gettransactionbyaddress/{address}](Alerts-Resource)
    * [/deposits/getnewaddress](Alerts-Resource)
    * [/deposits/getnewaddress](Alerts-Resource)
-   * [/deposits/getnewaddress](Alerts-Resource)
-   * [/deposits/getnewaddress](Alerts-Resource)
-   * [/deposits/getnewaddress](Alerts-Resource)
-   * [/deposits/getnewaddress](Alerts-Resource)
-        get /
-
-            Get new address
-        get /deposits/getnewaegonaddress
-
-            Get Aegon Cash's new address on Aegon Platform
-        get /deposits/gettransaction/{txid}
-
-            Get transaction data
-        get /deposits/gettransactionbyaddress/{address}
-
-            List transactions by address
-
-
-
-
-
-
-   * [/annotations](Annotation-Resource)     
-   * [/audit](Audit-Resource)
-   * [/authentication](Authentication-Resource)
-   * [/batches](Batches-Resource)
-   * [/collection](Collection-Resource)
-   * [/dashboards](Dashboard-Resource)
-   * [/discover](Discover-Resource)
-   * [/history](History-Resource)
-   * [/management](Management-Resource)
-   * [/metrics](Metrics-Resource)
-   * [/namespace](Namespace-Resource)
-   * [/users](Users-Resource)  
-
-## [Data Model](Data-Model)    
-  [Alert](Alert)       
-  [Annotation](Annotation)         
-  [Audit](Audit)      
-  [Batch](Batch)             
-  [Credentials](Credentials)       
-  [Dashboard](Dashboard)      
-  [History](History)    
-  [Metric](Metric)       
-  [Namespace](Namespace)                       
-  [Notification](Notification)        
-  [Trigger](Trigger)                           
-  [User](User)  
-  [Histogram](Histogram)           
-## [Transforms](Transforms)  
+#### Withdrawls | Saques
+   * [/withdrawals/createwithdrawal](Annotation-Resource)     
+   * [/withdrawals/gettransaction/{txid}](Audit-Resource)
+   * [/withdrawals/gettransactionbyaddress/{address}](Authentication-Resource)
+#### Utils | Utilitarios
+   * [/webhooks/notify](Batches-Resource)
+   * [/fees/list](Collection-Resource)
 ## [UI and Code Examples](UI-and-Code-Examples)  
+
+## [Wallet Management | Gerenciamento Carteira](Data-Model)    
+  [BTC Core](Alert)       
+  [Aegon Cash](Alert)       
