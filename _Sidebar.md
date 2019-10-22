@@ -13,18 +13,10 @@
 [Other | Outros](Namespaces)     
 
 ## [Restful Service API](Web-Service-API)  
-#### Deposits | Depositos
-   * [/deposits/getnewaddress](deposits-getnewaddress)
-   * [/deposits/getnewaegonaddress](deposits-getnewaegonaddress)
-   * [/deposits/gettransaction/{txid}](deposits-gettransaction)
-   * [/deposits/gettransactionbyaddress/{address}](deposits-gettransactionbyaddress)
-#### Withdrawls | Saques
-   * [/withdrawals/createwithdrawal](withdrawals-createwithdrawal)     
-   * [/withdrawals/gettransaction/{txid}](withdrawals-gettransaction)
-   * [/withdrawals/gettransactionbyaddress/{address}](withdrawals-gettransactionbyaddress)
-#### Utils | Utilitarios
-   * [/webhooks/notify](webhooks-notify)
-   * [/fees/list](fees-list)
+   * [/deposits](deposit-api)
+   * [/withdrawals](withdrawal-api)     
+   * [/webhooks](webhook-api)
+   * [/fees](fee-api)
 ## [Code Snippet | Exemplos](UI-and-Code-Examples)  
   [PHP](Alert)       
   [NodeJS](Alert)       
