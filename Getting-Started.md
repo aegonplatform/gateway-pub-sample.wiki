@@ -1,23 +1,23 @@
 [Home](Home)
 ***
 
-Aegon Gateway eh uma plataforma de pagamento/recebimento de cryptomoedas diretamente da sua carteira, ou seja, os seus crypto-ativos ficam em sua posse a todo momento, nao havendo necessidade de enviar ou receber para intermediarios economizando em taxas de blockchain e trazendo a seguranca para voce.
+Aegon Gateway é uma plataforma de pagamento/recebimento de cryptomoedas diretamente da sua carteira, ou seja, os seus crypto-ativos ficam em sua posse a todo momento, não havendo necessidade de enviar ou receber para intermediários, economizando em taxas de blockchain e trazendo segurança para você.
 
 Nossa plataforma fica instalada em sua VPS/Datacenter e interage com o seu sistema em ambiente seguro.
 
-Tambem pensamos no seu ```time to market``` para comecar o trabalho e utilizar nossos servicoes, ou seja, voce nao precisa de muito para iniciar os trabalhos, veja como eh facil.
+Também pensamos no seu ```time to market``` para começar o trabalho e utilizar nossos serviços, ou seja, você não precisa de muito para iniciar os trabalhos, veja como é fácil.
 
 # O que preciso?
 
-Em poucas palavras voce precisa:
-1. VPS para seus criptoativos e gateway
-2. Implementar deposito/saque usando nossas APIs
-3. Apontar seus DNSs para a VPS do gateway
+Em poucas palavras você precisa:
+1. VPS para seus cripto-ativos e gateway;
+2. Implementar depósito/saque usando nossas APIs;
+3. Apontar seus DNSs para a VPS do gateway.
 
-### VPS para seus criptoativos e gateway
-Voce precisara ter uma VPS atuando como um [full node](https://bitcoin.org/en/full-node) das carteiras que queira trabalhar, que no caso do BTC requer em torno de 300GB de disco, bem como uma VPS (de preferencia na mesma que esteja suas carteiras) para que a plataforma do nosso gateway seja instalada.
+### VPS para seus cripto-ativos e gateway
+Você vai precisar de uma VPS atuando como um [full node](https://bitcoin.org/en/full-node) das carteiras que queira trabalhar, que no caso do BTC requer em torno de 300GB de disco, bem como uma VPS (de preferência a mesma que esteja com suas carteiras) para que a plataforma do nosso gateway seja instalada.
 
-Estando no mesmo VPC/VPS, traz muito mais seguranca ao seus criptoativos pois removemos acessos a terceiros e nao ha exposicao a internet da comunicacao entre gateway/carteiras, evitando qualquer tipo de intervencao, phishing ou roubo de informacao.
+Estando no mesmo VPC/VPS, traz muito mais segurança ao seus cripto-ativos, pois removemos acessos a terceiros e não ha exposição a internet da comunicação entre gateway/carteiras, evitando qualquer tipo de intervenção, phishing ou roubo de informação.
 
 _Fornecemos VPS com tudo isso configurado, caso tenha interesse, entre em contato._
 
