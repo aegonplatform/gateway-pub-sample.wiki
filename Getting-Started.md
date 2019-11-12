@@ -36,8 +36,8 @@ Necessitamos de 2 apontamentos de seu domínio a sua VPS em que ficará o sistem
 * ```gateway-pub:``` Middleware que faz a ponte entre o servidor do gateway e sua aplicação.
 
 Um exemplo seria apontar os seguintes subdomínios da minha empresa ```mycompany.com``` para os IPs públicos de sua VPSs:
-```app.mycompany.com``` com ```A record``` para ```X.X.X.X```
-```pub.mycompany.com``` com ```A record``` para ```X.X.X.X```
+* ```app.mycompany.com``` com ```A record``` para ```X.X.X.X```
+* ```pub.mycompany.com``` com ```A record``` para ```X.X.X.X```
 
 # Configuração
 
