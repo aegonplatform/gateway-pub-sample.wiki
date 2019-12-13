@@ -8,7 +8,7 @@ Para editar as configurações selecione a aba **Configurações** da aplicaçã
 
 ## TRANSAÇÕES
 
-Na sessão transações estão todas as conigurações voltadas para as transações de saque e depósito feitas pelas aplicação conectada ao gateway.
+Na sessão transações estão todas as conigurações voltadas para as transações de saque e depósito feitas pela aplicação conectada ao gateway.
 
 ### Taxas de Blockchain
 
