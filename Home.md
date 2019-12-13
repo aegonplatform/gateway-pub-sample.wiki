@@ -6,3 +6,5 @@
 Aegon Gateway é uma plataforma de pagamento/recebimento de cryptomoedas diretamente da sua carteira, ou seja, os seus crypto-ativos ficam em sua posse a todo momento, não havendo necessidade de enviar ou receber para intermediários, economizando em taxas de blockchain e trazendo segurança para você.
 
 Nossa plataforma fica instalada em sua VPS/Datacenter e interage com o seu sistema em ambiente seguro.
+***
+[Como começar >>](Getting-Started)
