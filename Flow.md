@@ -1,15 +1,19 @@
-[User Guide | Guia Usuario](User-Guide)
+[User Guide | Guia Usuário](User-Guide)
 ***
 
-## Deposit Flow / Fluxo de deposito
+## Deposit Flow / Fluxo de déposito
 
-Para cada deposito, o gateway criara um novo endereo unico para deposito e o monitorara por um determinado periodo, periodo este configurado dentro da plataforma, na busca de transacoes efetivadas neste endereco. 
+Para cada depósito, o gateway cria um novo endereço único. Este endereço será monitorado por um determinado período (Configurável via UI do gateway) ou até encontrar uma transação iniciada com este endereço na blockchain. 
 
-Ao encontrar a transacao na blockchain, o gateway notificara o seu sistema ate que a transacao seja concluida, isso sendo o numero de transacoes, tambem configurado na plataforma, que seja considerada irreversivel na blockchain.
+Identificada uma transação associada ao endereço, é possível visualizá-la na UI do gateway e sua plataforma será notificada via [webhook](Webhook).
 
-Eh utilizado a tecnologia de webhooks que entrega ao seu sistema parametros que identiicam a transacao bem como o valor enviado.
+Essa notificação ocorrerá em dois momentos:
+1. Ao identificar que uma transação está associada ao endereço;
+2. Ao alcançar o número de confirmações necessárias (Configurável via UI do gateway).
 
-**Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema devera tratar caso o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
+> O número de confirmações definem o quanto a transação é irreversível, quanto mais confirmações, mais improvável a reverter.
+
+> **Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema deverá considerar que o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
 
 Gateway tambem fornece API para que o seu sistema faca chamadas REST para verificacao de um endereco ou transacao caso necessario.
 
