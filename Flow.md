@@ -28,7 +28,7 @@ Saiba mais em [API de depósito](Deposit-API).
 
 ***
 
-### Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)
+### Withdraw Flow / Fluxo de saque
 
 Assim que sua plataforma faz uma solicitação de saque para o gateway (Por intermédio do middleware gateway-pub), esta passa por algumas verificações de segurança, para prevenir fraude:
 * Janela de pagamento (Configurável via UI do gateway) - Define horários em dias da semana ou do mês em que os saques serão pagos.
@@ -43,6 +43,13 @@ Assim que sua plataforma faz uma solicitação de saque para o gateway (Por inte
 > O gateway fornece em sua API chamadas REST para verificação de um endereço ou uma transação na blockchain caso seja necessário.
 
 Saiba mais em [API de saque](Withdrawal-API).
+
+ (via your platform)
+ (via sua plataforma)
+
+
+
+
 
 ![Withdraw Flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/withdraw-system.png)
 
