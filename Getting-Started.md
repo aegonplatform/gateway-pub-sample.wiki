@@ -2,7 +2,7 @@
 
 ***
 
-# Do que preciso?
+## Do que preciso?
 1. [VPS para seus cripto-ativos e gateway](#1-vps-para-seus-cripto-ativos-e-gateway)
 2. [Apontar seus DNS(s) para a VPS do gateway](#2-apontar-seus-dnss-para-a-vps-do-gateway)
 3. [Instalar gateway na VPS](#3-instalar-gateway-na-vps)
