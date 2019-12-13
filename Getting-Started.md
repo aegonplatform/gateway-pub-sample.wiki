@@ -26,13 +26,13 @@ Um exemplo seria apontar os seguintes subdomínios da minha empresa ```mycompany
 
 Entre em contato conosco, faremos as configurações necessárias para isso.
 
-### 4. Implementar depósito/saque usando nossas API(s)
+### 4. Implementar depósito/saque em sua plataforma
 
 Nossas API(s) são extremamente simples de serem utilizadas, você apenas necessita de 1(uma) chamada RESTfull (JSON) para depósito e 1(uma) para saque passando o mínimo de informação possível.
 
 Veja mais em [Restfull Service API >>](Web-Service-API).
 
-### 4. Implementar página de recebimento de resposta do status das transações
+### 4. Implementar página de recebimento de resposta do status das transações em sua plataforma
 
 Você receberá algumas notificações referentes ao status das transações de seus cripto-ativos de forma ativa pelo seu gateway em `real-time`.
 
