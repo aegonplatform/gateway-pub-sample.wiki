@@ -1,5 +1,7 @@
-[User Guide | Guia Usuário](User-Guide)
+[<< Como começar](Getting-Started) | [Guia do Usuário >>](User Guide)
+
 ***
+
 * [Deposit Flow / Fluxo de déposito]()
 * [Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)]()
 * [Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)]()
@@ -43,3 +45,6 @@ Gateway tambem fornece API para que o seu sistema faca chamadas REST para verifi
 Quando uma solicitacao de saque feita pelo proprio Gateway, por exemplo, saque da sua carteira gateway para a sua ledger, sera **obrigatoriamente** solicitado aprovacao de 2 ou mais usuarios, uma vez aprovados, serao **pagos imediatamente**.
 
 ![Withdraw Flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/withdraw-gateway.png)
+
+***
+[<< Como começar](Getting-Started) | [Guia do Usuário >>](User Guide)
