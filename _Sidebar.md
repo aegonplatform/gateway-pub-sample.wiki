@@ -9,9 +9,11 @@
 - [Operacional](Dashboard-Operational)         
 - [Financeiro](Dashboard-Finance)     
 - [Meus créditos](Dashboard-Credits)        
-- [Congiguração](Dashboard-Configuration)    
-- [Segurança](Dashboard-Security)    
-- [Outros](Dashboard-Others)   
+- [Congiguração](Dashboard-Configuration)  
+
+## [Definições](definitions)   
+- [Segurança](User-Security)    
+- [Usuários](Users)
   
 ## [Restful Service API](Web-Service-API)  
    * [/deposits](Deposit-API)
