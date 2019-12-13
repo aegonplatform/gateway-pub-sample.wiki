@@ -8,7 +8,7 @@
     
 - [Operacional](Dashboard-Operational)         
 - [Financeiro](Dashboard-Finance)     
-- [Aegon Cash UI](Dashboard-Aegon-Cash-UI)        
+- [Meus créditos](Dashboard-Credits)        
 - [Configurando uma applicacão](Dashboard-Configuration)    
 - [Segurança](Dashboard-Security)    
 - [Outros](Dashboard-Others)   
