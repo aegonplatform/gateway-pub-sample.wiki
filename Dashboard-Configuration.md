@@ -44,7 +44,7 @@ Quando habilitado as trasações que excederem o valor definido no *Limite em BT
 
 O limite de saque e o token de aprovação trabalham em conjunto para tornar o processo mais seguro. Ao informar a quantidade de token para aprovação você esta informado ao gateway que todas as transações que excederem o limite de saque devem ser aprovadas pelos tokens enviado.
 
-> As transações manuais não se enquadram nesta regra, elas devem sempre ser aprovadas manualmente na aba **Financiero**.
+> As transações manuais não se enquadram nesta regra, elas devem sempre ser aprovadas manualmente na aba **Financeiro**.
 
 [[images/configurations-approval-tokens.png]]
 
