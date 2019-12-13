@@ -33,7 +33,7 @@ Saiba mais em [API de depósito](Deposit-API).
 Assim que sua plataforma faz uma solicitação de saque para o gateway (Por intermédio do middleware gateway-pub), esta passa por algumas verificações de segurança, para prevenir fraude:
 * Janela de pagamento (Configurável via UI do gateway) - Define horários em dias da semana ou do mês em que os saques serão pagos.
 * Limite de autorizadores (Configurável via UI do gateway) - Define a quantidade de usuários, com perfil de autorizador, necessária para aprovar um saque.
-* Limite máximo de saque (Configurável via UI do gateway) - Define um limite máximo de saque que pode ser aprovado automaticamente sem autorização administrador do gateway.
+* Limite máximo de saque (Configurável via UI do gateway) - Define um limite máximo de saque que pode ser aprovado automaticamente sem autorização do administrador do gateway.
 * Limite de segurança para saque - Impede qualquer saque com valor exorbitantes seja pago sem autorização do administrador do gateway, mesmo que o limite de saque seja superior ao limite de segurança.
 
 > Caso o saque solicitado por usa plataforma seja aprovado automaticamente (Por causa do limite máximo de saque) ou por meio da autorização do administrador, só será processado na próxima janela de pagamento. Se não houverem janelas de pagamento configuradas, será pago imediatamente.
