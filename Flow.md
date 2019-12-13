@@ -3,8 +3,9 @@
 ***
 ## Fluxos
 * [Deposit Flow / Fluxo de déposito](#deposit-flow--fluxo-de-déposito)
-* [Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)](#withdraw-flow-via-your-platform--fluxo-de-saque-via-sua-plataforma)
-* [Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)](#withdraw-flow-via-gatewayapp--fluxo-de-saque-via-gatewayapp)
+* [Withdraw Flow / Fluxo de saque](#withdraw-flow--fluxo-de-saque)
+    * [Via your platform/Via sua plataforma]()
+    * [Via gateway UI/Via UI do gateway]()
 
 ### Deposit Flow / Fluxo de déposito
 
@@ -44,22 +45,16 @@ Assim que sua plataforma faz uma solicitação de saque para o gateway (Por inte
 
 Saiba mais em [API de saque](Withdrawal-API).
 
- (via your platform)
- (via sua plataforma)
-
-
-
-
+1. Via your platform/Via sua plataforma
 
 ![Withdraw Flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/withdraw-system.png)
 
-***
-
-### Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)
-
-Quando uma solicitacao de saque feita pelo proprio Gateway, por exemplo, saque da sua carteira gateway para a sua ledger, sera **obrigatoriamente** solicitado aprovacao de 2 ou mais usuarios, uma vez aprovados, serao **pagos imediatamente**.
+2. Via gateway UI/Via UI do gateway
 
 ![Withdraw Flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/withdraw-gateway.png)
 
+> Saques solicitados pela UI do gateway são pagos imediatamente (Não entram na janela de pagamento), porém sempre necessitam de aprovação da quantidade de autorizadores configurada e código do [Google Authentication](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=pt_BR).
+
 ***
+
 [<< Como começar](Getting-Started) | [Guia do Usuário >>](User-Guide)
