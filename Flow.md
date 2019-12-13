@@ -1,5 +1,8 @@
 [User Guide | Guia Usuário](User-Guide)
 ***
+* [Deposit Flow / Fluxo de déposito]()
+* [Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)]()
+* [Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)]()
 
 ## Deposit Flow / Fluxo de déposito
 
@@ -15,12 +18,13 @@ Essa notificação ocorrerá em dois momentos:
 
 **Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema deverá considerar que o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
 
-Gateway tambem fornece API para que o seu sistema faca chamadas REST para verificacao de um endereco ou transacao caso necessario.
+O gateway fornece uma API para que o seu sistema faça chamadas REST para verificação de um endereço ou uma transação caso seja necessário.
 
 ![Deposit flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/deposit_flow.png)
 
 ***
-## Withdraw Flow (via your system) / Fluxo de saque (via seu sistema)
+
+## Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)
 
 Assim que o seu sistema faz uma solicitacao de saque para o gateway, esta passa por algumas verificacoes de seguranca, como prevencao de fraude bem como limites de saque, este limite configurado na plataforma, caso as verificacoes passem sem problemas, a solicitacao entra agendada para a proxima janela de pagamento sem necessidade de alguma intervencao.
 
