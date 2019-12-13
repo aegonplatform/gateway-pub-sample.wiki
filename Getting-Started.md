@@ -1,10 +1,6 @@
 [<< Início](Home)
 ***
 # Do que preciso?
-1. VPS para seus cripto-ativos e gateway;
-2. Implementar depósito/saque usando nossas APIs;
-3. Apontar seus DNSs para a VPS do gateway.
-
 ### 1. VPS para seus cripto-ativos e gateway
 Você vai precisar de uma VPS atuando como um [full node](https://bitcoin.org/en/full-node) das carteiras que queira trabalhar, que no caso do BTC requer em torno de 300GB de disco, bem como uma VPS (de preferência a mesma que esteja com suas carteiras) para que a plataforma do nosso gateway seja instalada.
 
@@ -12,15 +8,7 @@ Estando no mesmo VPC/VPS, traz muito mais segurança ao seus cripto-ativos, pois
 
 _Fornecemos VPS com tudo isso configurado, caso tenha interesse, entre em contato._
 
-### Implementar depósito/saque usando nossas APIs
-
-Nossas APIs são extremamente simples de serem utilizadas, você apenas necessita de 1(uma) chamada RESTfull (JSON) para depósito e 1(uma) para saque passando o mínimo de informação possível.
-
-Você receberá algumas notificações referentes as transações de seus cripto-ativos e pronto, esta integrado.
-
-Aqui você encontra todos os detalhes de nossa [Restfull Service API](Web-Service-API).
-
-### Apontar seus DNSs para a VPS do gateway
+### 2. Apontar seus DNSs para a VPS do gateway
 
 Necessitamos de 2 apontamentos de seu domínio a sua VPS em que ficará o sistema do gateway, são eles:
 * ```gateway-app:``` Aplicação para gerenciamento da plataforma do gateway;
@@ -29,6 +17,14 @@ Necessitamos de 2 apontamentos de seu domínio a sua VPS em que ficará o sistem
 Um exemplo seria apontar os seguintes subdomínios da minha empresa ```mycompany.com``` para os IPs públicos de sua VPSs:
 * ```app.mycompany.com``` com ```A record``` para ```X.X.X.X```
 * ```pub.mycompany.com``` com ```A record``` para ```X.X.X.X```
+
+### 3. Implementar depósito/saque usando nossas APIs
+
+Nossas APIs são extremamente simples de serem utilizadas, você apenas necessita de 1(uma) chamada RESTfull (JSON) para depósito e 1(uma) para saque passando o mínimo de informação possível.
+
+Você receberá algumas notificações referentes as transações de seus cripto-ativos e pronto, esta integrado.
+
+Aqui você encontra todos os detalhes de nossa [Restfull Service API](Web-Service-API).
 
 # Configuração
 
