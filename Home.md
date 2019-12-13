@@ -7,4 +7,4 @@ Aegon Gateway é uma plataforma de pagamento/recebimento de cryptomoedas diretam
 
 Nossa plataforma fica instalada em sua VPS/Datacenter e interage com o seu sistema em ambiente seguro.
 
-[Como começar >](https://github.com/aegonplatform/gateway-pub-sample/wiki/Getting-Started)
+[Como começar >>](https://github.com/aegonplatform/gateway-pub-sample/wiki/Getting-Started)
