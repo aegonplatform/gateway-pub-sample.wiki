@@ -30,13 +30,13 @@ O agendamento permite configurar quando as **Transacões aprovadas** seram execu
 
 ### Janelas de pagamento
 
-Identifica em qual momento as transações aprovadas serão executadas. Essa configuraçõa pode ser feito para Dia do mês/Horário e Dia da Semana/Horário.
+Identifica em qual momento as transações aprovadas serão executadas. Essa configuração pode ser feito para ```Dia do mês/Horário``` ou ``Dia da Semana/Horário```.
 
 [[images/configurations-payment-window.png]]
 
 ### Limite de saque
 
-Quando habilitado as trasações que excederem o valor definido como limite serão adicionadas na lista de **Aguardando aprovação**. Esta é uma medida de segurança que permite o gestor do sistema controla o fluxo de saída do caixa do gateway.
+Quando habilitado as trasações que excederem o valor definido no *Limite em BTC* serão adicionadas na lista de **Aguardando aprovação**. Esta é uma medida de segurança que permite o gestor do sistema controlar o fluxo de saída de caixa do gateway.
 
 [[images/configurations-withdrawal-limit.png]]
 
