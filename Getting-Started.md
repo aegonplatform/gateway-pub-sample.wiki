@@ -1,10 +1,12 @@
 [<< Início](Home)
+
 ***
+
 # Do que preciso?
 ### 1. VPS para seus cripto-ativos e gateway
 Você vai precisar de uma VPS atuando como um [full node](https://bitcoin.org/en/full-node) das carteiras que queira trabalhar, que no caso do BTC requer em torno de 300GB de disco, bem como uma VPS (de preferência a mesma que esteja com suas carteiras) para que a plataforma do nosso gateway seja instalada.
 
-Estando no mesmo VPC/VPS, traz muito mais segurança ao seus cripto-ativos, pois removemos acessos a terceiros e não há exposição a internet da comunicação entre gateway/carteiras, evitando qualquer tipo de intervenção, phishing ou roubo de informação.
+Estando no mesmo VPC/VPS, traz muito mais segurança ao seus cripto-ativos, pois removemos acessos de terceiros e não há exposição a internet da comunicação entre gateway/carteiras, evitando qualquer tipo de intervenção, phishing ou roubo de informação.
 
 > Fornecemos VPS com tudo isso configurado, caso tenha interesse, entre em contato.
 
@@ -18,14 +20,26 @@ Um exemplo seria apontar os seguintes subdomínios da minha empresa ```mycompany
 * ```app.mycompany.com``` com ```A record``` para ```X.X.X.X```
 * ```pub.mycompany.com``` com ```A record``` para ```X.X.X.X```
 
-### 3. Implementar depósito/saque usando nossas APIs
+### 3. Instalar gateway na VPS
 
-Nossas APIs são extremamente simples de serem utilizadas, você apenas necessita de 1(uma) chamada RESTfull (JSON) para depósito e 1(uma) para saque passando o mínimo de informação possível.
+É de nossa responsabilidade a instalação e configuração do gateway onde você deseja colocá-la em sua VPS.
 
-Você receberá algumas notificações referentes as transações de seus cripto-ativos e pronto, esta integrado.
+Entre em contato conosco, faremos as configurações necessárias para isso.
 
-Aqui você encontra todos os detalhes de nossa [Restfull Service API](Web-Service-API).
+### 4. Implementar depósito/saque usando nossas API(s)
 
-# Configuração
+Nossas API(s) são extremamente simples de serem utilizadas, você apenas necessita de 1(uma) chamada RESTfull (JSON) para depósito e 1(uma) para saque passando o mínimo de informação possível.
 
-É de nossa responsabilidade a instalação e configuração da nossa plataforma onde você deseja coloca-la, entre em contato que faremos as configurações necessárias para isso.
+Veja mais em [Restfull Service API >>](Web-Service-API).
+
+### 4. Implementar página de recebimento de resposta do status das transações
+
+Você receberá algumas notificações referentes ao status das transações de seus cripto-ativos de forma ativa pelo seu gateway em `real-time`.
+
+Para que isso seja possível, é necessário implementar em sua plataforma uma página de recebimento de resposta do status das transações.
+
+Veja mais em [Webhook >>]().
+
+***
+
+[Entendendo o fluxo >>](Flow)
