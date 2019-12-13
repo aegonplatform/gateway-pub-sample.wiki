@@ -10,7 +10,7 @@
 
 Para cada depósito, o gateway cria um novo endereço único. Este endereço será monitorado por um determinado período (Configurável via UI do gateway) ou até encontrar uma transação iniciada com este endereço na blockchain. 
 
-Identificada uma transação associada ao endereço, é possível visualizá-la na UI do gateway e sua plataforma será notificada via [webhook](Webhook).
+Identificada uma transação associada ao endereço, é possível visualizá-la na UI do gateway e sua plataforma será notificada via [webhook](Webhook) (Configurável via UI do gateway).
 
 Essa notificação ocorrerá em dois momentos:
 1. Ao identificar que uma transação está associada ao endereço;
@@ -21,6 +21,8 @@ Essa notificação ocorrerá em dois momentos:
 **Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema deverá considerar que o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
 
 O gateway fornece em sua API chamadas REST para verificação de um endereço ou uma transação na blockchain caso seja necessário.
+
+Saiba mais em [API de depósito >>](Deposit-API)
 
 ![Deposit flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/deposit_flow.png)
 
