@@ -22,7 +22,7 @@ Essa notificação ocorrerá em dois momentos:
 
 O gateway fornece em sua API chamadas REST para verificação de um endereço ou uma transação na blockchain caso seja necessário.
 
-Saiba mais em [API de depósito >>](Deposit-API)
+Saiba mais em [API de depósito](Deposit-API).
 
 ![Deposit flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/deposit_flow.png)
 
