@@ -32,7 +32,7 @@ Nossas API(s) são extremamente simples de serem utilizadas, você apenas necess
 
 Veja mais em [Restfull Service API >>](Web-Service-API).
 
-### 4. Implementar página de recebimento de resposta do status das transações em sua plataforma
+### 5. Implementar página de recebimento de resposta do status das transações em sua plataforma
 
 Você receberá algumas notificações referentes ao status das transações de seus cripto-ativos de forma ativa pelo seu gateway em `real-time`.
 
