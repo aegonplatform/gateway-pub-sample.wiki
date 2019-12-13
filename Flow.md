@@ -16,7 +16,7 @@ Essa notificação ocorrerá em dois momentos:
 1. Ao identificar que uma transação está associada ao endereço;
 2. Ao alcançar o número de confirmações necessárias (Configurável via UI do gateway).
 
-    > O número de confirmações definem o quanto a transação é irreversível, quanto mais confirmações, mais improvável a reverter.
+    > O número de confirmações definem o quanto a transação é irreversível, quanto mais confirmações, mais improvável reverter.
 
 **Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema deverá considerar que o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
 
