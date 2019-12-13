@@ -1,4 +1,4 @@
-[<< Início](Home) - [Entendendo o fluxo >>](Flow)
+[<< Início](Home)
 
 ***
 
@@ -42,4 +42,4 @@ Veja mais em [Webhook >>]().
 
 ***
 
-[<< Início](Home) - [Entendendo o fluxo >>](Flow)
+[Entendendo o fluxo >>](Flow)
