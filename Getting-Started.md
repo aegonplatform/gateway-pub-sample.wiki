@@ -36,7 +36,7 @@ Entre em contato conosco, faremos as configurações necessárias para isso.
 
 Nossas API(s) são extremamente simples de serem utilizadas, você apenas necessita de 1(uma) chamada RESTfull (JSON) para depósito e 1(uma) para saque passando o mínimo de informação possível.
 
-Saiba mais em [Restfull Service API >>](Web-Service-API).
+Saiba mais em [Restfull Service API](Web-Service-API).
 
 ### 5. Implementar página de recebimento de resposta do status das transações em sua plataforma
 
@@ -44,7 +44,7 @@ Você receberá algumas notificações referentes ao status das transações de 
 
 Para que isso seja possível, é necessário implementar em sua plataforma uma página de recebimento de resposta do status das transações.
 
-Saiba mais em [Webhook >>]().
+Saiba mais em [Webhook](Webhook).
 
 ***
 
