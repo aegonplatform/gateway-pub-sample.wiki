@@ -3,6 +3,12 @@
 ***
 
 # Do que preciso?
+1. [VPS para seus cripto-ativos e gateway]()
+2. [Apontar seus DNS(s) para a VPS do gateway]()
+3. [Instalar gateway na VPS]()
+4. [Implementar depósito/saque em sua plataforma]()
+5. [Implementar página de recebimento de resposta do status das transações em sua plataforma]()
+
 ### 1. VPS para seus cripto-ativos e gateway
 Você vai precisar de uma VPS atuando como um [full node](https://bitcoin.org/en/full-node) das carteiras que queira trabalhar, que no caso do BTC requer em torno de 300GB de disco, bem como uma VPS (de preferência a mesma que esteja com suas carteiras) para que a plataforma do nosso gateway seja instalada.
 
