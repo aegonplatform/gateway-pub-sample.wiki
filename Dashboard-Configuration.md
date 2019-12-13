@@ -4,11 +4,11 @@ A interface do gateway trabalha por contexto de aplicacão, isso quer dizer que 
 
 Para editar as configurações selecione a aba **Configurações** da aplicação selecionada.
 
-## TRANSAÇÕES
+### TRANSAÇÕES
 
 Na sessão transações estão todas as conigurações voltadas para as transações de saque e depósito feitas pelas aplicação conectada ao gateway.
 
-### Taxas de Blockchain
+#### Taxas de Blockchain
 
 Caso habilitado indica que a taxa de transação de blockchain será cobrada do cliente (destinatário). A taxa de blockchain é uma taxa de transação de criptomoeda que é cobrada dos usuários ao realizar transações de criptografia, está taxa é cobrada para processar a transação na rede.
 
