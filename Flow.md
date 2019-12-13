@@ -1,12 +1,12 @@
 [<< Como começar](Getting-Started) | [Guia do Usuário >>](User Guide)
 
 ***
-
+# Fluxos
 * [Deposit Flow / Fluxo de déposito]()
 * [Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)]()
 * [Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)]()
 
-## Deposit Flow / Fluxo de déposito
+### Deposit Flow / Fluxo de déposito
 
 Para cada depósito, o gateway cria um novo endereço único. Este endereço será monitorado por um determinado período (Configurável via UI do gateway) ou até encontrar uma transação iniciada com este endereço na blockchain. 
 
@@ -26,7 +26,7 @@ O gateway fornece uma API para que o seu sistema faça chamadas REST para verifi
 
 ***
 
-## Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)
+### Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)
 
 Assim que o seu sistema faz uma solicitacao de saque para o gateway, esta passa por algumas verificacoes de seguranca, como prevencao de fraude bem como limites de saque, este limite configurado na plataforma, caso as verificacoes passem sem problemas, a solicitacao entra agendada para a proxima janela de pagamento sem necessidade de alguma intervencao.
 
@@ -40,7 +40,7 @@ Gateway tambem fornece API para que o seu sistema faca chamadas REST para verifi
 
 ***
 
-## Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)
+### Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)
 
 Quando uma solicitacao de saque feita pelo proprio Gateway, por exemplo, saque da sua carteira gateway para a sua ledger, sera **obrigatoriamente** solicitado aprovacao de 2 ou mais usuarios, uma vez aprovados, serao **pagos imediatamente**.
 
