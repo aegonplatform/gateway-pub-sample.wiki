@@ -6,7 +6,7 @@ Você vai precisar de uma VPS atuando como um [full node](https://bitcoin.org/en
 
 Estando no mesmo VPC/VPS, traz muito mais segurança ao seus cripto-ativos, pois removemos acessos a terceiros e não há exposição a internet da comunicação entre gateway/carteiras, evitando qualquer tipo de intervenção, phishing ou roubo de informação.
 
-_Fornecemos VPS com tudo isso configurado, caso tenha interesse, entre em contato._
+> Fornecemos VPS com tudo isso configurado, caso tenha interesse, entre em contato.
 
 ### 2. Apontar seus DNS(s) para a VPS do gateway
 
