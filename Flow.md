@@ -20,7 +20,7 @@ Essa notificação ocorrerá em dois momentos:
 
 **Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema deverá considerar que o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
 
-O gateway fornece uma API para que o seu sistema faça chamadas REST para verificação de um endereço ou uma transação caso seja necessário.
+O gateway fornece em sua API chamadas REST para verificação de um endereço ou uma transação na blockchain caso seja necessário.
 
 ![Deposit flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/deposit_flow.png)
 
