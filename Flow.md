@@ -30,7 +30,12 @@ Saiba mais em [API de depósito](Deposit-API).
 
 ### Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)
 
-Assim que o seu sistema faz uma solicitacao de saque para o gateway, esta passa por algumas verificacoes de seguranca, como prevencao de fraude bem como limites de saque, este limite configurado na plataforma, caso as verificacoes passem sem problemas, a solicitacao entra agendada para a proxima janela de pagamento sem necessidade de alguma intervencao.
+Assim que sua plataforma faz uma solicitação de saque para o gateway (Por intermédio do middleware gateway-pub), esta passa por algumas verificações de segurança, para prevenir fraude:
+* Limite de segurança que bloqueia saque de valores exorbitantes;
+* Limite de saque (Configurável via UI do gateway), que torna a transação sujeita a aprovação prêvia pelo administrador do gateway;
+* 
+
+este limite configurado na plataforma, caso as verificacoes passem sem problemas, a solicitacao entra agendada para a proxima janela de pagamento sem necessidade de alguma intervencao.
 
 Caso seja necessario aprovacao, seja por limite, ou valor muito alto, o gateway solicita aprovacao da solicitacao de saque, que deve ser aprovado por 2 ou mais aprovadores, uma vez aprovados, **serao pagos na proxima janela**.
 
