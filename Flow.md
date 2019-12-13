@@ -1,4 +1,4 @@
-[<< Como começar](Getting-Started) | [Guia do Usuário >>](User Guide)
+[<< Como começar](Getting-Started) | [Guia do Usuário >>](User-Guide)
 
 ***
 ## Fluxos
