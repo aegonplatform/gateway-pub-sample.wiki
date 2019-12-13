@@ -49,4 +49,4 @@ Quando uma solicitacao de saque feita pelo proprio Gateway, por exemplo, saque d
 ![Withdraw Flow](https://raw.githubusercontent.com/wiki/aegonplatform/gateway-pub-sample/images/withdraw-gateway.png)
 
 ***
-[<< Como começar](Getting-Started) | [Guia do Usuário >>](User Guide)
+[<< Como começar](Getting-Started) | [Guia do Usuário >>](User-Guide)
