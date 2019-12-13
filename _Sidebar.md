@@ -11,8 +11,9 @@
 - [Meus créditos](Dashboard-Credits)        
 - [Configurações](Dashboard-Configuration)  
 
-## [Definições](definitions)   
-- [Segurança](User-Security)    
+## [Definições](definitions)
+- [Aplicações](Applications)
+- [Segurança](Security)    
 - [Usuários](Users)
   
 ## [Restful Service API](Web-Service-API)  
