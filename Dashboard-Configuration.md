@@ -30,7 +30,7 @@ O agendamento permite configurar quando as **Transacões aprovadas** seram execu
 
 ### Janelas de pagamento
 
-Identifica em qual momento as transações aprovadas serão executadas. Essa configuração pode ser feito para ```Dia do mês/Horário``` ou ``Dia da Semana/Horário```.
+Identifica em qual momento as transações aprovadas serão executadas. Essa configuração pode ser feito para ```Dia do mês/Horário``` ou ```Dia da Semana/Horário```.
 
 [[images/configurations-payment-window.png]]
 
