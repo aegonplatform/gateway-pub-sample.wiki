@@ -91,7 +91,7 @@ Disparar evento idividualmente:
 
 [[images/configurations-webhooks-transactions-dispatch-pending.png]]
 
-Um outro recurso importante para auxilizar na implantação do webhook é a visualização do log fornecido pelo webhook quando ele é disparado. Este log é fornecido pelo próprio webhook, etão o desenvolvedor pode consultá-lo clicando no icon ```(+)```no registro do evento:
+Outro recurso importante para auxilizar na implantação do webhook é a visualização do log no evento. Este log é fornecido pela própria aplicacão cliente quando webhook é disparado, etão o desenvolvedor pode consultá-lo para saber o que aconteceu clicando no icon ```(+)``` no evento:
 
 [[images/configurations-webhooks-transactions-logs.png]]
 
