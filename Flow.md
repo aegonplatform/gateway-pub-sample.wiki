@@ -1,7 +1,7 @@
 [<< Como começar](Getting-Started) | [Guia do Usuário >>](User Guide)
 
 ***
-# Fluxos
+## Fluxos
 * [Deposit Flow / Fluxo de déposito]()
 * [Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)]()
 * [Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)]()
