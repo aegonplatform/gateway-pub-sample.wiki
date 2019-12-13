@@ -8,7 +8,7 @@ Estando no mesmo VPC/VPS, traz muito mais segurança ao seus cripto-ativos, pois
 
 _Fornecemos VPS com tudo isso configurado, caso tenha interesse, entre em contato._
 
-### 2. Apontar seus DNSs para a VPS do gateway
+### 2. Apontar seus DNS(s) para a VPS do gateway
 
 Necessitamos de 2 apontamentos de seu domínio a sua VPS em que ficará o sistema do gateway, são eles:
 * ```gateway-app:``` Aplicação para gerenciamento da plataforma do gateway;
