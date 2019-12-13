@@ -1,4 +1,4 @@
-[<< Início](Home)        |        [Entendendo o fluxo >>](Flow)
+[<< Início](Home) | [Entendendo o fluxo >>](Flow)
 
 ***
 
