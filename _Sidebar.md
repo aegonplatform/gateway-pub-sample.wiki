@@ -7,7 +7,7 @@
 [Operacional](Dashboard-Operational)         
 [Financeiro](Dashboard-Finance)     
 [Aegon Cash UI](Dashboard-Aegon-Cash-UI)        
-[Configurações](Dashboard-Configuration)    
+[Configurando uma applicacão](Dashboard-Configuration)    
 [Segurança](Dashboard-Security)    
 [Outros](Dashboard-Others)     
 ## [Restful Service API](Web-Service-API)  
