@@ -1,10 +1,6 @@
 [<< Início](Home)
 ***
-Pensamos no seu ```time to market``` para começar o trabalho e utilizar nossos serviços, ou seja, você não precisa de muito para iniciar os trabalhos, veja como é fácil.
-
-# O que preciso?
-
-Em poucas palavras você precisa:
+# Do que preciso?
 1. VPS para seus cripto-ativos e gateway;
 2. Implementar depósito/saque usando nossas APIs;
 3. Apontar seus DNSs para a VPS do gateway.
