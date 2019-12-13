@@ -4,7 +4,7 @@
 [Como comecar](Getting-Started)   
 [Entendendo o fluxo](Flow)   
 
-## [Guia Usuario](User-Guide) 
+## [Guia Usuario](Applicação) 
     
 - [Operacional](Dashboard-Operational)         
 - [Financeiro](Dashboard-Finance)     
