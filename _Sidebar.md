@@ -9,7 +9,7 @@
 - [Operacional](Dashboard-Operational)         
 - [Financeiro](Dashboard-Finance)     
 - [Meus créditos](Dashboard-Credits)        
-- [Congiguração](Dashboard-Configuration)  
+- [Configurações](Dashboard-Configuration)  
 
 ## [Definições](definitions)   
 - [Segurança](User-Security)    
