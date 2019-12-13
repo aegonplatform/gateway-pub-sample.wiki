@@ -2,9 +2,9 @@
 
 ***
 ## Fluxos
-* [Deposit Flow / Fluxo de déposito]()
-* [Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)]()
-* [Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)]()
+* [Deposit Flow / Fluxo de déposito](#deposit-flow--fluxo-de-déposito)
+* [Withdraw Flow (via your platform) / Fluxo de saque (via sua plataforma)](#withdraw-flow-via-your-platform--fluxo-de-saque-via-sua-plataforma)
+* [Withdraw Flow (via GatewayApp) / Fluxo de saque (via GatewayApp)](#withdraw-flow-via-gatewayapp--fluxo-de-saque-via-gatewayapp)
 
 ### Deposit Flow / Fluxo de déposito
 
