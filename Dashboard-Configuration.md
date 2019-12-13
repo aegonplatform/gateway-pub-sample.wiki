@@ -1,3 +1,5 @@
+# Configurações
+
 A interface do gateway trabalha por contexto de aplicacão, isso quer dizer que as abas sempre vão estar relacionadas a aplicação selecionada no momento. Você não precisa clicar em um botão para salvar as as alterações feitas na aba configuração, elas serão salvas automaticamente ao concluir a edição.
 
 > Importante! Confirme a aplicação selecionada antes de iniciar qualquer alteração nas configurações.
