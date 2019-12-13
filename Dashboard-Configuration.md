@@ -4,6 +4,8 @@ A interface do gateway trabalha por contexto de aplicacão, isso quer dizer que 
 
 Para editar as configurações selecione a aba **Configurações** da aplicação selecionada.
 
+[[images/configurations-tab.png]]
+
 ## TRANSAÇÕES
 
 Na sessão transações estão todas as conigurações voltadas para as transações de saque e depósito feitas pelas aplicação conectada ao gateway.
@@ -12,27 +14,39 @@ Na sessão transações estão todas as conigurações voltadas para as transaç
 
 Caso habilitado indica que a taxa de transação de blockchain será cobrada do cliente (destinatário). A taxa de blockchain é uma taxa de transação de criptomoeda que é cobrada dos usuários ao realizar transações de criptografia, está taxa é cobrada para processar a transação na rede.
 
+[[images/configurations-transactons-fee.png]]
+
 ### Confirmações de Blockchain
 
 Define o número de confirmações para que uma transação seja considerada totalmente válida e irreversível.
+
+[[images/configurations-blockchain.png]]
 
 ### Agendamento
 
 O agendamento permite configurar quando as **Transacões aprovadas** seram executadas.
 
+[[images/configurations-scheduling.png]]
+
 ### Janelas de pagamento
 
 Identifica em qual momento as transações aprovadas serão executadas. Essa configuraçõa pode ser feito para Dia do mês/Horário e Dia da Semana/Horário.
 
+[[images/configurations-payment-window.png]]
+
 ### Limite de saque
 
 Quando habilitado as trasações que excederem o valor definido como limite serão adicionadas na lista de **Aguardando aprovação**. Esta é uma medida de segurança que permite o gestor do sistema controla o fluxo de saída do caixa do gateway.
+
+[[images/configurations-withdrawal-limit.png]]
 
 ### Total de token para aprovação
 
 O limite de saque e o token de aprovação trabalham em conjunto para tornar o processo mais seguro. Ao informar a quantidade de token para aprovação você esta informado ao gateway que todas as transações que excederem o limite de saque devem ser aprovadas pelos tokens enviado.
 
 > As transações manuais não se enquadram nesta regra, elas devem sempre ser aprovadas manualmente na aba **Financiero**.
+
+[[images/configurations-approval-tokens.png]]
 
 ## CONFIGURAÇÃO DE EXPIRAÇÃO
 
@@ -42,6 +56,8 @@ Todos os recursos da aplicação que precisam ser expirados vão estar nesta ses
 
 Define a quantidade de dias para que o endereço de depósito seja inutilizável.
 
+[[images/configurations-deposit-address.png]]
+
 ## GATEWAY
 
 Configurações do gateway de pagamento
@@ -49,4 +65,35 @@ Configurações do gateway de pagamento
 ### Webhooks
 
 Webhooks permitem que serviços externos sejam notificados quando certos eventos acontecem. Quando os eventos especificados acontecerem, enviaremos uma solicitação GET para cada um dos URLs que você fornecer.
+
+[[images/configurations-webhooks.png]]
+
+Você pode acompanhar o status dos enventos disparados através do botão ```[Transações]```. 
+
+Informações:
+- **Registrado em**: Informa quando o evento foi disparado;
+- **Evento**: Informa o tipo de evento disparado;
+- **Status**: Informa se o evento foi ```Enviado```,  se etá ```Pendente``` ou se houve ```Falha``` ao enviar;
+- **Tentativas**: Informa o número de tentativas que o webhook disparou;
+- **Última tentativa**: Informa a data da última tentativa de disparo do webhook;
+- **Carteira**: Informa o endereço da carteira da transação;
+- **ID da transação**: Informa o id da transação na blockchain.
+
+[[images/configurations-webhooks-transactions.png]]
+
+Além das informações fornecidas na tabela você pode disparar o webhook novamente para todos os eventos pendentes ou um por um pelo botão disparar novamente no registro.
+
+Disparar todos os eventos pendentes:
+
+[[images/configurations-webhooks-transactions-dispatch-all-pending.png]]
+
+Disparar evento idividualmente:
+
+[[images/configurations-webhooks-transactions-dispatch-pending.png]]
+
+Um outro recurso importante para auxilizar na implantação do webhook é a visualização do log fornecido pelo webhook quando ele é disparado. Este log é fornecido pelo próprio webhook, etão o desenvolvedor pode consultá-lo clicando no icon ```(+)```no registro do evento:
+
+[[images/configurations-webhooks-transactions-logs.png]]
+
+
 
