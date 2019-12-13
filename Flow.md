@@ -13,7 +13,7 @@ Essa notificação ocorrerá em dois momentos:
 
 > O número de confirmações definem o quanto a transação é irreversível, quanto mais confirmações, mais improvável a reverter.
 
-> **Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema deverá considerar que o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
+**Importante:** O valor depositado pode ser diferente do que o cliente deveria ter enviado, ou seja, seu sistema deverá considerar que o valor na moeda (BTC ou outra) seja maior ou menor do que o esperado.
 
 Gateway tambem fornece API para que o seu sistema faca chamadas REST para verificacao de um endereco ou transacao caso necessario.
 
