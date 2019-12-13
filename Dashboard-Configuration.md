@@ -64,7 +64,13 @@ Configurações do gateway de pagamento
 
 ### Webhooks
 
-Webhooks permitem que serviços externos sejam notificados quando certos eventos acontecem. Quando os eventos especificados acontecerem, enviaremos uma solicitação GET para cada um dos URLs que você fornecer.
+Webhooks permitem que serviços externos sejam notificados quando certos eventos acontecem. Quando os eventos especificados acontecerem, enviaremos uma solicitação GET para a URL que você fornecer.
+
+> Verifique os exemplos de códigos disponíveis pra fazer a implementação do código.
+
+Exemplos:
+- JavaScript <falta adicioanr link>
+- PHP <falta adicioanr link>
 
 [[images/configurations-webhooks.png]]
 
