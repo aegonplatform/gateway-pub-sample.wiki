@@ -1,7 +1,7 @@
 ![Aegon ](https://avatars1.githubusercontent.com/u/50140594?s=80&v=4)
 ======
 [Início](Home)  
-[Como comecar](Getting-Started)   
+[Primeiros passos](Getting-Started)   
 [Entendendo o fluxo](Flow)   
 
 ## [Applicação](application) 
