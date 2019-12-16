@@ -4,13 +4,13 @@ O gateway suporta várias aplicações conectadas, estas aplicacões se conectam
 
 Para conectar uma nova aplicação acesse o item de menu *Aplicações* no menu do usuário.
 
-[[images/application-user-menu.png]]
+[[images/applications-user-menu.png]]
 
 ### Gateway Pub
 
 O Gateway Pub é a aplicação responsável por realizar as conexões externas do gateway. As aplicações adicionadas devem usar o endpoint informado nessa sessão com suas respectivas ```Key``` e ```Secret``` para registrar transações.
 
-[[images/application-gateway-pub-endpint.png]]
+[[images/applications-gateway-pub-endpoint.png]]
 
 > Cada Gateway tem o seu próprio **Gateway Pub**.
 
@@ -62,4 +62,4 @@ O Gateway Pub é a aplicação responsável por realizar as conexões externas d
 
 A sessão *Aplicações* permite adicionar as assinaturas para as aplicações que iram se conectar ao **Gateway Pub**, sem essa assinatura não é possível registrar as transações.
 
-[[images/application-applications.png]]
+[[images/applications-applications.png]]
