@@ -68,4 +68,9 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
 
 [[images/applications-application-form.png|width=300px]]
 
+Existem dois tipos de aplicação, **Master** e **Slave**. 
 
+- **Master**: A aplicação Master já vem cadastrada por padrão, ela é resposável por se conectar com o Gateway Pub da Aegon para solicitar créditos. 
+- **Slave**: As aplicações do tipo Slave se conectam apenas com a aplicacão Master, toda solicitação de crédito é feita diretamente para Master.
+
+> **Importante!**: Não altere a ```Key``` e ```Secret``` da aplicacão **Master** sem o concentimento da equipe da Aegon, isso pode parar os serviços de integração entre os gateways.
