@@ -23,22 +23,18 @@ A sessão *Aplicações* permite adicionar as assinaturas para as aplicações q
 Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]```. Opcionalmente informe a **Key** e a **Secret** da asua aplicação, caso não seja informado o Gateway irá gera uma automáticamente. Use esses dados de acesso para poder conectar ao Gateway Pub.
 
 <table>
-<tr>
-  <td rowspan="4">
-    [[images/applications-application-form.png]]
-  </td>
-  <td>
-    Apelido: O nome que identifica a aplicação;
-  </td>
-</tr>
-<tr>
-<td>
-
-  | Email | Email do responsável pela aaplicacão; |
-  | Key | Chava da aplicação. Caso fique em branco é gerada automáticamente; | Secret | Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente; |
-  | Dashboard | Caso habilitado permite visualizar o dashbord da aplicação |
-</td>
-</tr>
+  <tr>
+    <td rowspan="4">
+      [[images/applications-application-form.png]]
+    </td>
+    <td>
+      Apelido: O nome que identifica a aplicação;
+    </td>
+  </tr>
+  <tr><td>Email: Email do responsável pela aaplicacão;</td></tr>
+  <tr><td>Key: Chava da aplicação. Caso fique em branco é gerada automáticamente;</td></tr>
+  <tr><td>Secret: Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente;</td></tr>
+  <tr><td>Dashboard: Caso habilitado permite visualizar o dashbord da aplicação.</td></tr>
 </table>
 
 
