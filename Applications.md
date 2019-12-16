@@ -25,7 +25,7 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
 [[images/applications-application-form.png|width=300px]]
 
 | Campo | Descrição |
-|:---|:---|
+|---|---|
 | Apelido | O nome que identifica a aplicação; |
 | Email | Email do responsável pela aaplicacão; |
 | Key | Chava da aplicação. Caso fique em branco é gerada automáticamente; | Secret | Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente; |
