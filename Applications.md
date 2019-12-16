@@ -24,7 +24,7 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
 
 <table>
   <tr>
-    <td rowspan="4">
+    <td rowspan="5">
       [[images/applications-application-form.png|width=300px]]
     </td>
     <td>
