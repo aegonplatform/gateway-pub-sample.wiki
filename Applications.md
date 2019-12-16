@@ -4,7 +4,7 @@ O gateway suporta várias aplicações conectadas, estas aplicacões se conectam
 
 Para conectar uma nova aplicação acesse o item de menu *Aplicações* no menu do usuário.
 
-[[images/applications-user-menu.png|width=600px]]
+[[images/applications-user-menu.png|width=500px]]
 
 ### Gateway Pub
 
@@ -25,7 +25,7 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
 <table>
   <tr>
     <td rowspan="4">
-      [[images/applications-application-form.png|width=300]]
+      [[images/applications-application-form.png|width=300px]]
     </td>
     <td>
       <strong>Apelido</strong>: O nome que identifica a aplicação;
