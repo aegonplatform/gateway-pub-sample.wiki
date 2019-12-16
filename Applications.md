@@ -31,10 +31,10 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
       Apelido: O nome que identifica a aplicação;
     </td>
   </tr>
-  <tr><td>Email: Email do responsável pela aaplicacão;</td></tr>
-  <tr><td>Key: Chava da aplicação. Caso fique em branco é gerada automáticamente;</td></tr>
-  <tr><td>Secret: Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente;</td></tr>
-  <tr><td>Dashboard: Caso habilitado permite visualizar o dashbord da aplicação.</td></tr>
+  <tr><td><strong>Email</strong>: Email do responsável pela aaplicacão;</td></tr>
+  <tr><td><strong>Key</strong>: Chava da aplicação. Caso fique em branco é gerada automáticamente;</td></tr>
+  <tr><td><strong>Secret</strong>: Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente;</td></tr>
+  <tr><td><strong>Dashboard</strong>: Caso habilitado permite visualizar o dashbord da aplicação.</td></tr>
 </table>
 
 
