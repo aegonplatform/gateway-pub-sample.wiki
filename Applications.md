@@ -24,17 +24,20 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
 
 <table>
 <tr>
-  <td>
-    [[images/applications-application-form.png|width=300px]]
+  <td rowspan="4">
+    [[images/applications-application-form.png]]
   </td>
   <td>
-| Campo | Descrição |
-|---|---|
-| Apelido | O nome que identifica a aplicação; |
-| Email | Email do responsável pela aaplicacão; |
-| Key | Chava da aplicação. Caso fique em branco é gerada automáticamente; | Secret | Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente; |
-| Dashboard | Caso habilitado permite visualizar o dashbord da aplicação |
+    Apelido: O nome que identifica a aplicação;
   </td>
+</tr>
+<tr>
+<td>
+
+  | Email | Email do responsável pela aaplicacão; |
+  | Key | Chava da aplicação. Caso fique em branco é gerada automáticamente; | Secret | Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente; |
+  | Dashboard | Caso habilitado permite visualizar o dashbord da aplicação |
+</td>
 </tr>
 </table>
 
