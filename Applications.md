@@ -25,10 +25,10 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
 <table>
   <tr>
     <td rowspan="4">
-      [[images/applications-application-form.png]]
+      [[images/applications-application-form.png|width=300]]
     </td>
     <td>
-      Apelido: O nome que identifica a aplicação;
+      <strong>Apelido</strong>: O nome que identifica a aplicação;
     </td>
   </tr>
   <tr><td><strong>Email</strong>: Email do responsável pela aaplicacão;</td></tr>
