@@ -60,7 +60,7 @@ O Gateway Pub é a aplicação responsável por realizar as conexões externas d
 
 ### Aplicações
 
-A sessão *Aplicações* permite adicionar as assinaturas para as aplicações que iram se conectar ao **Gateway Pub**, sem essa assinatura não é possível registrar as transações.
+A sessão *Aplicações* permite adicionar as assinaturas para as aplicações que se conectarão ao gateway através do **Gateway Pub**, sem essa assinatura não é possível registrar as transações.
 
 [[images/applications-applications.png]]
 
