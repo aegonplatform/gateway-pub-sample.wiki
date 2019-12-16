@@ -24,6 +24,13 @@ Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]`
 
 [[images/applications-application-form.png|width=300px]]
 
+| Campo | Descrição |
+|:---|:---|
+| Apelido | O nome que identifica a aplicação; |
+| Email | Email do responsável pela aaplicacão; |
+| Key | Chava da aplicação. Caso fique em branco é gerada automáticamente; | Secret | Chave Secreta da aplicação. Caso fique em branco é gerada automáticamente; |
+| Dashboard | Caso habilitado permite visualizar o dashbord da aplicação |
+
 Existem dois tipos de aplicação, **Master** e **Slave**. 
 
 - **Master**: A aplicação Master já vem cadastrada por padrão, ela é resposável por se conectar com o Gateway Pub da Aegon para solicitar créditos. 
