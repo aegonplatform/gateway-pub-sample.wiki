@@ -75,7 +75,7 @@ Existem dois tipos de aplicação, **Master** e **Slave**.
 
 > **Importante!**: Não altere a ```Key``` e ```Secret``` da aplicacão **Master** sem o concentimento da equipe da Aegon, isso pode parar os serviços de integração entre os gateways.
 
-```bash
+```
     +----------------------------+
     | Nome da     | Assinaturas  |
     | Applicação  | (key/secret) |
