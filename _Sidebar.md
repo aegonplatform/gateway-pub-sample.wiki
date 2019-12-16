@@ -4,7 +4,7 @@
 [Primeiros passos](Getting-Started)   
 [Entendendo o fluxo](Flow)   
 
-## [Applicação](application) 
+## [Applicação](Application) 
     
 - [Operacional](Dashboard-Operational)         
 - [Financeiro](Dashboard-Finance)     
