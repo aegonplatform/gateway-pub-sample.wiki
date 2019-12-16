@@ -64,7 +64,7 @@ A sessão *Aplicações* permite adicionar as assinaturas para as aplicações q
 
 [[images/applications-applications.png]]
 
-Para adicionar conectar uma nova aplicação clique no botão ```[Adicionar aplicação]```. Opcionalmente informe a **Key** e a **Secret** da asua apliclação, caso não seja informado o Gateway irá gera uma automáticamente. Use esses dados de acesso para poder conectar ao Gateway Pub.
+Para adicionar uma nova aplicação clique no botão ```[Adicionar aplicação]```. Opcionalmente informe a **Key** e a **Secret** da asua aplicação, caso não seja informado o Gateway irá gera uma automáticamente. Use esses dados de acesso para poder conectar ao Gateway Pub.
 
 [[images/applications-application-form.png|width=300px]]
 
