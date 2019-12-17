@@ -34,4 +34,3 @@ Todos os dados recebidos sao do formato JSON.
 |[Depositos](deposit-api)   |API para manipulacao de DEPOSITOS   |GET   |/deposits   |
 |[Saques](Withdrawal-API)   |API para manipulacao de SAQUES   |GET   |/withdrawals   |
 |[WebHooks](webhook-api)   |API para manipulacao de WEBHOOKS   |GET   |/webhooks   |
-|[Fee](fee-api)   |API para manipulacao de FEE   |GET   |/fees   |
