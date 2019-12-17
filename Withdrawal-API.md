@@ -6,9 +6,9 @@ Disponibiliza metodos para manipulacao de dados referentes a saques.
 
 |Endpoint   |Metodo   |Descricao   |
 |---|---|---|
-|[/withdrawals/createwithdrawal](##nova-solicitacao-de-saque)   |GET   |Cria nova solicitacao de saque   |
+|[/withdrawals/createwithdrawal](#nova-solicitacao-de-saque)   |GET   |Cria nova solicitacao de saque   |
 |[/withdrawals/gettransaction/{txid}](#retorna-dados-de-uma-transacao-por-id)   |GET  |Retorna dados de uma transacao por ID   |   
-|[/withdrawals/gettransactionbyaddress/{address}](#)  |GET  |Retorna dados de uma transacao por endereco de deposito   |   
+|[/withdrawals/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transacao por endereco de deposito   |   
 
 ## Nova solicitacao de saque    
 Cria nova solicitacao de saque.     
@@ -27,8 +27,12 @@ GET
 |Nome   |Tipo   |Descricao   |Mandatorio   |   
 |---|---|---|---|
 |ticker   |string   |Ticker da Moeda, ex: BTC   |Sim   |   
-|email   |string   |Email da pessoa solicitando endereco   |Sim   |   
-|source   |string   |Nome do seu sistema   |Nao   |   
+|email   |string   |Email da pessoa solicitando o saque   | Sim   |   
+|address   |string   |Endereco do ticker da moeda que recebera o montante   |Sim   |   
+|amount   |string   |Valor na moeda (ex: BTC) solicitado.   |Sim   |   
+|destTag   |string   |DestTag caso o destino possua e exija esta informação   | Nao   |   
+|note   |string   |Anotacoes    |Nao   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
 
 **Exemplo de resposta**    
 
@@ -39,18 +43,21 @@ GET
   "status": "finished",
   "amount": 0.001,
   "address": "2NGZrVvZG92qGYqzTLjCAewvPZ7JE8S8VxE",
+  "txid": "ba235cae02835d060555d2fb95fea7e5ae428ca095cabb1ea5e2cdf60397d452",
   "confirmations": 1,
-  "fee": -0.00000221,
+  "fee": -0.00000368,
   "approved": true,
-  "source": "my-app",
+  "auto": true,
   "joker": {},
-  "scheduling": 1571144319149,
-  "created": 1571144319149,
-  "email": "test@test.com",
-  "transactionId": "5da5c27f8f6d920072ae6170",
-  "id": "5da5c27f8f6d920072ae616f",
-  "txid": "3ae5224aba1aa351bdec3559251c514d74303d0b17b20ddf44298e14eeb88f43",
-  "finished": 1571144774669
+  "scheduling": 1576593706069,
+  "created": 1576593706070,
+  "finished": 1576595061245,
+  "customer": {
+    "email": "test@test.com",
+    "name": "Test",
+    "lang": "en",
+    "created": 1576598468137
+  }
 }
 ```
 
@@ -60,16 +67,18 @@ GET
 |---|---|---|
 |ticker   |string   |Ticker da Moeda, ex: BTC   |   
 |type   |string   |Identifica o tipo de transacao   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
+|status   |string   |Indica a situação atual do registro: ```**scheduled** (saque agendado para pagamento no gateway), **rejected** (saque rejeitado no gateway), **no-funds** (saque aguardando fundos para pagamento), **blockchain** (saque enviado para blockchain), **finished** (saque finalizado)```   |   
+|amount   |string   |Valor da transacao na blockchain (valor depositado de fato na blockchain)   |   
+|address   |string   |Endereço associado a esta transação   |   
+|txid   |string   |ID da transação   |   
+|confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
+|fee   |string   |Taxa cobrada nesta transação.   |   
+|approved   |string   |Indica se a transação foi aprovada manualmente dentro do gateway   |   
+|auto   |string   |Indica se a transação foi aprovada automaticamente dentro do gateway   |   
+|scheduling   |string   |Timestamp agendado para pagamento pelo gateway   |   
+|created   |string   |Timestamp da criação da transação no gateway   |   
+|finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
 
 ***
 
@@ -77,7 +86,7 @@ GET
 Retorna dados de uma transacao por ID.    
 
 **Resource URL**   
-`/deposits/gettransaction/{txid}`
+`/withdrawals/gettransaction/{txid}`
 
 **Available Version**  
 Todas     
@@ -85,31 +94,41 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parametros QueryString**   
+**Parametros do EndPoint**   
 
 |Nome   |Tipo   |Descricao   |Mandatorio   |   
 |---|---|---|---|
 |txid   |string   |Id da Transacao   |Sim   |   
+
+**Exemplo de envio**
+```http
+http://saturn-gateway-pub.aegonplatform.fun/api/withdrawals/gettransaction/ee0e5bbb6f761f64c726cb891c28ffd5fbddf9a965c74dc671fd6ae2ed2b21b1
+```
 
 **Exemplo de resposta**    
 
 ```json
 {
   "ticker": "btc",
-  "type": "deposit",
+  "type": "withdrawal",
   "status": "finished",
-  "amount": 0.0001,
-  "address": "mzopGdUJQieVt2kFP3jUKHnKWcRkCJHuJD",
-  "txid": "2e1c357e41321ff12d73305a2e700e581cc0a48fcb9f8b3e2c0fb582d5f6adc5",
+  "amount": 0.001,
+  "address": "2NGZrVvZG92qGYqzTLjCAewvPZ7JE8S8VxE",
+  "txid": "ba235cae02835d060555d2fb95fea7e5ae428ca095cabb1ea5e2cdf60397d452",
   "confirmations": 1,
-  "fee": 0,
+  "fee": -0.00000368,
   "approved": true,
-  "source": "mind7-coin",
-  "created": 1571688438343,
-  "email": "email@hosting.com",
-  "transactionId": "5dae0ff782f33a51fa320a94",
-  "id": "5dae0ff682f33a51fa320a93",
-  "finished": 1571688497486
+  "auto": true,
+  "joker": {},
+  "scheduling": 1576593706069,
+  "created": 1576593706070,
+  "finished": 1576595061245,
+  "customer": {
+    "email": "test@test.com",
+    "name": "Test",
+    "lang": "en",
+    "created": 1576598468137
+  }
 }
 ```
 
@@ -119,15 +138,87 @@ GET
 |---|---|---|
 |ticker   |string   |Ticker da Moeda, ex: BTC   |   
 |type   |string   |Identifica o tipo de transacao   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
+|status   |string   |Indica a situação atual do registro: ```**scheduled** (saque agendado para pagamento no gateway), **rejected** (saque rejeitado no gateway), **no-funds** (saque aguardando fundos para pagamento), **blockchain** (saque enviado para blockchain), **finished** (saque finalizado)```   |   
+|amount   |string   |Valor da transacao na blockchain (valor depositado de fato na blockchain)   |   
+|address   |string   |Endereço associado a esta transação   |   
+|txid   |string   |ID da transação   |   
+|confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
+|fee   |string   |Taxa cobrada nesta transação.   |   
+|approved   |string   |Indica se a transação foi aprovada manualmente dentro do gateway   |   
+|auto   |string   |Indica se a transação foi aprovada automaticamente dentro do gateway   |   
+|scheduling   |string   |Timestamp agendado para pagamento pelo gateway   |   
+|created   |string   |Timestamp da criação da transação no gateway   |   
+|finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
 
+***
+
+## Retorna dados de uma transacao por Endereço (address)    
+Retorna dados de uma transacao por Endereço (address).    
+
+**Resource URL**   
+`/withdrawals/gettransactionbyaddress/{address}`
+
+**Available Version**  
+Todas     
+
+**HTTP Methods**  
+GET    
+
+**Parametros do EndPoint**   
+
+|Nome   |Tipo   |Descricao   |Mandatorio   |   
+|---|---|---|---|
+|address   |string   |Endereco que gerou a Transacao   |Sim   |   
+
+**Exemplo de envio**
+```http
+http://saturn-gateway-pub.aegonplatform.fun/api/withdrawals/gettransactionbyaddress/mhQXSiDjNWue5AM58qrdbBC5ZUbNLi4tYb
+```
+
+**Exemplo de resposta**    
+
+```json
+{
+  "ticker": "btc",
+  "type": "withdrawal",
+  "status": "finished",
+  "amount": 0.001,
+  "address": "2NGZrVvZG92qGYqzTLjCAewvPZ7JE8S8VxE",
+  "txid": "ba235cae02835d060555d2fb95fea7e5ae428ca095cabb1ea5e2cdf60397d452",
+  "confirmations": 1,
+  "fee": -0.00000368,
+  "approved": true,
+  "auto": true,
+  "joker": {},
+  "scheduling": 1576593706069,
+  "created": 1576593706070,
+  "finished": 1576595061245,
+  "customer": {
+    "email": "test@test.com",
+    "name": "Test",
+    "lang": "en",
+    "created": 1576598468137
+  }
+}
+```
+
+**Modelo de dados / Resposta**   
+
+|Nome   |Tipo   |Descricao   |   
+|---|---|---|
+|ticker   |string   |Ticker da Moeda, ex: BTC   |   
+|type   |string   |Identifica o tipo de transacao   |   
+|status   |string   |Indica a situação atual do registro: ```**scheduled** (saque agendado para pagamento no gateway), **rejected** (saque rejeitado no gateway), **no-funds** (saque aguardando fundos para pagamento), **blockchain** (saque enviado para blockchain), **finished** (saque finalizado)```   |   
+|amount   |string   |Valor da transacao na blockchain (valor depositado de fato na blockchain)   |   
+|address   |string   |Endereço associado a esta transação   |   
+|txid   |string   |ID da transação   |   
+|confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
+|fee   |string   |Taxa cobrada nesta transação.   |   
+|approved   |string   |Indica se a transação foi aprovada manualmente dentro do gateway   |   
+|auto   |string   |Indica se a transação foi aprovada automaticamente dentro do gateway   |   
+|scheduling   |string   |Timestamp agendado para pagamento pelo gateway   |   
+|created   |string   |Timestamp da criação da transação no gateway   |   
+|finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
 ***
