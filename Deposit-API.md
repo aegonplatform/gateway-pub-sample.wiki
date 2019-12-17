@@ -70,11 +70,16 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parametros QueryString**   
+**Parametros do EndPoint**   
 
 |Nome   |Tipo   |Descricao   |Mandatorio   |   
 |---|---|---|---|
 |txid   |string   |Id da Transacao   |Sim   |   
+
+**Exemplo de envio**
+```http
+http://saturn-gateway-pub.aegonplatform.fun/api/deposits/gettransaction/ee0e5bbb6f761f64c726cb891c28ffd5fbddf9a965c74dc671fd6ae2ed2b21b1
+```
 
 **Exemplo de resposta**    
 
@@ -84,17 +89,18 @@ GET
   "type": "deposit",
   "status": "finished",
   "amount": 0.0001,
-  "address": "mzopGdUJQieVt2kFP3jUKHnKWcRkCJHuJD",
-  "txid": "2e1c357e41321ff12d73305a2e700e581cc0a48fcb9f8b3e2c0fb582d5f6adc5",
+  "address": "mhQXSiDjNWue5AM58qrdbBC5ZUbNLi4tYb",
+  "txid": "ee0e5bbb6f761f64c726cb891c28ffd5fbddf9a965c74dc671fd6ae2ed2b21b1",
   "confirmations": 1,
   "fee": 0,
   "approved": true,
-  "source": "mind7-coin",
-  "created": 1571688438343,
-  "email": "email@hosting.com",
-  "transactionId": "5dae0ff782f33a51fa320a94",
-  "id": "5dae0ff682f33a51fa320a93",
-  "finished": 1571688497486
+  "auto": true,
+  "created": 1576519822033,
+  "finished": 1576520716660,
+  "customer": {
+    "email": "admin@aegonplatform.com",
+    "lang": "en",
+  }
 }
 ```
 
@@ -104,15 +110,16 @@ GET
 |---|---|---|
 |ticker   |string   |Ticker da Moeda, ex: BTC   |   
 |type   |string   |Identifica o tipo de transacao   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
-|status   |string   |Indica a situacao atual do registro   |   
+|status   |string   |Indica a situação atual do registro: ```**blockchain** (transação esta em blockchain e nao confirmada ainda), **finished** (ja confirmada e finalizada)```   |   
+|amount   |string   |Valor da transacao na blockchain (valor depositado de fato na blockchain)   |   
+|address   |string   |Endereço associado a esta transação   |   
+|txid   |string   |ID da transação   |   
+|confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
+|fee   |string   |Taxa cobrada nesta transação.   |   
+|approved   |string   |Indica se a transação foi aprovada manualmente dentro do gateway   |   
+|auto   |string   |Indica se a transação foi aprovada automaticamente dentro do gateway   |   
+|created   |string   |Timestamp da criação da transação no gateway   |   
+|finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
 
 ***
