@@ -19,7 +19,6 @@
 ## [Restful Service API](Web-Service-API)  
    * [/deposits](Deposit-API)
    * [/withdrawals](Withdrawal-API)
-   * [/fees](Fee-API)
 
 ## [Exemplos](Code-Examples)  
 
