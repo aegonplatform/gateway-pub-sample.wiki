@@ -19,7 +19,7 @@
 ## [Restful Service API](Web-Service-API)  
    * [/deposits](Deposit-API)
    * [/withdrawals](Withdrawal-API)
-   * [/webhooks](Webhooks-API)
+   * [/webhooks](WebHook-Examples)
 
 ## [Exemplos](Code-Examples)  
 
