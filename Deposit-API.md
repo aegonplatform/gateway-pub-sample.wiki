@@ -1,4 +1,6 @@
 [Guia do Usuário](User-Guide) | [Web Service API](Web-Service-API)
+[<< Como começar](Getting-Started) | [Guia do Usuário >>](User-Guide)
+
 ***
 
 # Endpoints para API de Depositos
