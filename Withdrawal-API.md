@@ -9,7 +9,9 @@ Disponibiliza métodos para manipulação de dados referentes a saques.
 |---|---|---|
 |[/withdrawals/createwithdrawal](#nova-solicitacao-de-saque)   |GET   |Cria nova solicitação de saque   |
 |[/withdrawals/gettransaction/{txid}](#retorna-dados-de-uma-transacao-por-id)   |GET  |Retorna dados de uma transação por ID   |   
-|[/withdrawals/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transação por endereço de depósito   |   
+|[/withdrawals/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transação por endereço de depósito   | 
+  
+> Veja alguns [classes para seu projeto e exemplos de código](https://github.com/aegonplatform/gateway-pub-sample) em sua linguagem de programação.
 
 ## Nova solicitação de saque    
 Cria nova solicitação de saque.     
