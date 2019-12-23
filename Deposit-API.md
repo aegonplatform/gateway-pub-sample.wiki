@@ -1,8 +1,8 @@
-[<< Web Service API](Web-Service-API) | [Guia do Usuário >>](User-Guide)
+[<< Web Service API](Web-Service-API) | [Saques >>](User-Guide)
 
 ***
 
-# Endpoints para API de Depositos
+# Endpoints para API de Depósitos
 Disponibiliza métodos para manipulação de dados referentes a depósitos.
 
 |Endpoint   |Método   |Descrição   |
@@ -227,3 +227,5 @@ http://gateway-pub.mydomain.com/api/deposits/aegonpurchaseorder?ticker=btc&email
 |fee   |string   |Taxa negociada para utilização do gateway   |   
 
 ***
+
+[<< Web Service API](Web-Service-API) | [Saques >>](User-Guide)
