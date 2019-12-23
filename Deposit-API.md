@@ -112,7 +112,7 @@ http://gateway-pub.mydomain.com/api/deposits/gettransaction/ee0e5bbb6f761f64c726
 |address   |string   |Endereço associado a esta transação   |   
 |txid   |string   |ID da transação   |   
 |confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
-|fee   |string   |Taxa cobrada nesta transação.   |   
+|fee   |string   |Taxa da blockchain cobrada nesta transação   |   
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
@@ -174,7 +174,7 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
 |address   |string   |Endereço associado a esta transação   |   
 |txid   |string   |ID da transação   |   
 |confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
-|fee   |string   |Taxa cobrada nesta transação   | 
+|fee   |string   |Taxa da blockchain cobrada nesta transação   | 
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
