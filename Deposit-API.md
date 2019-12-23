@@ -24,7 +24,7 @@ Todas
 **HTTP Methods**  
 GET
 
-**Parâmetros QueryString**   
+**Parâmetros**   
 
 |Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
@@ -70,7 +70,7 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parâmetros do EndPoint**   
+**Parâmetros**   
 
 |Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
@@ -135,7 +135,7 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parâmetros do EndPoint**   
+**Parâmetros**   
 
 |Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
@@ -200,7 +200,7 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parâmetros do QueryString**   
+**Parâmetros**   
 
 |Nome   |Tipo   |Descricao   |Mandatorio   |   
 |---|---|---|---|
