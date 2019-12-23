@@ -1,7 +1,3 @@
-[Depósitos >>](Deposit-API)
-
-***
-
 # Web Service API    
 Nossa plataforma oferece servicos RESTful para acesso rapido, facil e seguro aos dados da Aegon Gateway. Voce pode usar estas APIs para interagir e gerenciar conteudos dentro do Aegon Gateway. 
 
