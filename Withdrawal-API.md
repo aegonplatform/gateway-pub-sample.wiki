@@ -31,8 +31,8 @@ GET
 |email   |string   |Email da pessoa solicitando o saque   | Sim   |   
 |address   |string   |Endereço do ticker da moeda que receberá o montante   |Sim   |   
 |amount   |string   |Valor na moeda (ex: BTC) solicitado   |Sim   |   
-|destTag   |string   |DestTag caso o destino possua e exija esta informação   | Nao   |   
-|note   |string   |Anotações    |Nao   |   
+|destTag   |string   |DestTag caso o destino possua e exija esta informação   | Não   |   
+|note   |string   |Anotações    |Não   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
 
 **Exemplo de resposta**    
