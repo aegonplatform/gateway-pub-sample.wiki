@@ -2,7 +2,7 @@
 
 ***
 
-# Endpoints para API de Depósitos
+# API de depósito
 Disponibiliza métodos para manipulação de dados referentes a depósitos.
 
 |Endpoint   |Método   |Descrição   |
