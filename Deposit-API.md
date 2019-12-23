@@ -11,8 +11,8 @@ Disponibiliza métodos para manipulação de dados referentes a depósitos.
 |[/deposits/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transação por endereço   |   
 |[/deposits/aegonpurchaseorder](#)   |GET   |Solicita novo endereço de depósito para adquirir Aegon Cash (créditos)   |
 
-## Novo endereço depósito    
-Solicita novo endereço depósito.     
+## Novo endereço para depósito    
+Solicita novo endereço para depósito.     
 
 **Resource URL**   
 `/deposits/getnewaddress`
@@ -49,7 +49,7 @@ http://gateway-pub.mydomain.fun/api/deposits/getnewaddress?ticker=BTC&email=test
 
 **Modelo de dados / Resposta**   
 
-|Nome   |Tipo   |Descricao   |   
+|Nome   |Tipo   |Descrição   |   
 |---|---|---|
 |address   |string   |Endereço do ticker solicitado   |   
 |destTag   |string   |Flag para "Tag Destination", mercados futuros, retorno sempre vazio   |   
@@ -92,8 +92,6 @@ http://gateway-pub.mydomain.com/api/deposits/gettransaction/ee0e5bbb6f761f64c726
   "txid": "ee0e5bbb6f761f64c726cb891c28ffd5fbddf9a965c74dc671fd6ae2ed2b21b1",
   "confirmations": 1,
   "fee": 0,
-  "approved": true,
-  "auto": true,
   "created": 1576519822033,
   "finished": 1576520716660,
   "customer": {
@@ -108,23 +106,21 @@ http://gateway-pub.mydomain.com/api/deposits/gettransaction/ee0e5bbb6f761f64c726
 |Nome   |Tipo   |Descricao   |   
 |---|---|---|
 |ticker   |string   |Ticker da Moeda, ex: BTC   |   
-|type   |string   |Identifica o tipo de transacao   |   
-|status   |string   |Indica a situação atual do registro: ```**blockchain** (transação esta em blockchain e nao confirmada ainda), **finished** (ja confirmada e finalizada)```   |   
-|amount   |string   |Valor da transacao na blockchain (valor depositado de fato na blockchain)   |   
+|type   |string   |Identifica o tipo de transação   |   
+|status   |string   |Indica a situação atual do registro: ```**blockchain** (transação esta em blockchain e não confirmada ainda), **finished** (já confirmada e finalizada)```   |   
+|amount   |string   |Valor da transação na blockchain (valor depositado de fato na blockchain)   |   
 |address   |string   |Endereço associado a esta transação   |   
 |txid   |string   |ID da transação   |   
 |confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
 |fee   |string   |Taxa cobrada nesta transação.   |   
-|approved   |string   |Indica se a transação foi aprovada manualmente dentro do gateway   |   
-|auto   |string   |Indica se a transação foi aprovada automaticamente dentro do gateway   |   
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
 
 ***
 
-## Retorna dados de uma transacao por Endereço (address)    
-Retorna dados de uma transacao por Endereço (address).    
+## Retorna dados de uma transação por endereço (address)    
+Retorna dados de uma transação por endereço (address).    
 
 **Resource URL**   
 `/deposits/gettransactionbyaddress/{address}`
@@ -135,11 +131,11 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parametros do EndPoint**   
+**Parâmetros do EndPoint**   
 
-|Nome   |Tipo   |Descricao   |Mandatorio   |   
+|Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
-|address   |string   |Endereco que gerou a Transacao   |Sim   |   
+|address   |string   |Endereço que gerou a Transação   |Sim   |   
 
 **Exemplo de envio**
 ```http
@@ -158,8 +154,6 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
   "txid": "ee0e5bbb6f761f64c726cb891c28ffd5fbddf9a965c74dc671fd6ae2ed2b21b1",
   "confirmations": 1,
   "fee": 0,
-  "approved": true,
-  "auto": true,
   "created": 1576519822033,
   "finished": 1576520716660,
   "customer": {
@@ -171,18 +165,16 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
 
 **Modelo de dados / Resposta**   
 
-|Nome   |Tipo   |Descricao   |   
+|Nome   |Tipo   |Descrição   |   
 |---|---|---|
 |ticker   |string   |Ticker da Moeda, ex: BTC   |   
-|type   |string   |Identifica o tipo de transacao   |   
-|status   |string   |Indica a situação atual do registro: ```**blockchain** (transação esta em blockchain e nao confirmada ainda), **finished** (ja confirmada e finalizada)```   |   
-|amount   |string   |Valor da transacao na blockchain (valor depositado de fato na blockchain)   |   
+|type   |string   |Identifica o tipo de transação   |   
+|status   |string   |Indica a situação atual do registro: ```**blockchain** (transação esta em blockchain e não confirmada ainda), **finished** (já confirmada e finalizada)```   |   
+|amount   |string   |Valor da transação na blockchain (valor depositado de fato na blockchain)   |   
 |address   |string   |Endereço associado a esta transação   |   
 |txid   |string   |ID da transação   |   
 |confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
-|fee   |string   |Taxa cobrada nesta transação.   |   
-|approved   |string   |Indica se a transação foi aprovada manualmente dentro do gateway   |   
-|auto   |string   |Indica se a transação foi aprovada automaticamente dentro do gateway   |   
+|fee   |string   |Taxa cobrada nesta transação   | 
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
