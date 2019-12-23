@@ -18,7 +18,7 @@ Solicita novo endereço para depósito.
 **Resource URL**   
 `/deposits/getnewaddress`
 
-**Versão API**  
+**Available Version**  
 Todas     
 
 **HTTP Methods**  
