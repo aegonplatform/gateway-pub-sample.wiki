@@ -1,5 +1,4 @@
-[Guia do Usuário](User-Guide) | [Web Service API](Web-Service-API)
-[<< Como começar](Getting-Started) | [Guia do Usuário >>](User-Guide)
+[<< Web Service API](Web-Service-API) | [Guia do Usuário >>](User-Guide)
 
 ***
 
