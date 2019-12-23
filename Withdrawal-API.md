@@ -39,26 +39,9 @@ GET
 
 ```json
 {
-  "ticker": "btc",
-  "type": "withdrawal",
-  "status": "finished",
   "amount": 0.001,
-  "address": "2NGZrVvZG92qGYqzTLjCAewvPZ7JE8S8VxE",
-  "txid": "ba235cae02835d060555d2fb95fea7e5ae428ca095cabb1ea5e2cdf60397d452",
-  "confirmations": 1,
-  "fee": -0.00000368,
-  "approved": true,
-  "auto": true,
-  "joker": {},
   "scheduling": 1576593706069,
-  "created": 1576593706070,
-  "finished": 1576595061245,
-  "customer": {
-    "email": "test@test.com",
-    "name": "Test",
-    "lang": "en",
-    "created": 1576598468137
-  }
+  "created": 1576593706070
 }
 ```
 
@@ -66,25 +49,14 @@ GET
 
 |Nome   |Tipo   |Descricao   |   
 |---|---|---|
-|ticker   |string   |Ticker da Moeda, ex: BTC   |   
-|type   |string   |Identifica o tipo de transacao   |   
-|status   |string   |Indica a situação atual do registro: ```**scheduled** (saque agendado para pagamento no gateway), **rejected** (saque rejeitado no gateway), **no-funds** (saque aguardando fundos para pagamento), **blockchain** (saque enviado para blockchain), **finished** (saque finalizado)```   |   
 |amount   |string   |Valor da transacao na blockchain (valor depositado de fato na blockchain)   |   
-|address   |string   |Endereço associado a esta transação   |   
-|txid   |string   |ID da transação   |   
-|confirmations   |string   |Quantidade de confirmações na blockchain desta transação   |   
-|fee   |string   |Taxa cobrada nesta transação.   |   
-|approved   |string   |Indica se a transação foi aprovada manualmente dentro do gateway   |   
-|auto   |string   |Indica se a transação foi aprovada automaticamente dentro do gateway   |   
 |scheduling   |string   |Timestamp agendado para pagamento pelo gateway   |   
 |created   |string   |Timestamp da criação da transação no gateway   |   
-|finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
-|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
 
 ***
 
-## Retorna dados de uma transacao por ID    
-Retorna dados de uma transacao por ID.    
+## Retorna dados de uma transação por ID    
+Retorna dados de uma transação por ID.    
 
 **Resource URL**   
 `/withdrawals/gettransaction/{txid}`
@@ -95,9 +67,9 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parametros do EndPoint**   
+**Parâmetros do EndPoint**   
 
-|Nome   |Tipo   |Descricao   |Mandatorio   |   
+|Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
 |txid   |string   |Id da Transacao   |Sim   |   
 
