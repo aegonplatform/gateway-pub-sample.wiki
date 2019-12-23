@@ -73,7 +73,7 @@ GET
 
 |Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
-|txid   |string   |Id da Transação   |Sim   |   
+|txid   |string   |Id da transação   |Sim   |   
 
 **Exemplo de envio**
 ```http
@@ -115,7 +115,7 @@ http://gateway-pub.mydomain.com/api/deposits/gettransaction/ee0e5bbb6f761f64c726
 |fee   |string   |Taxa cobrada nesta transação.   |   
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
-|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
 
 ***
 
@@ -135,7 +135,7 @@ GET
 
 |Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
-|address   |string   |Endereço que gerou a Transação   |Sim   |   
+|address   |string   |Endereço que gerou a transação   |Sim   |   
 
 **Exemplo de envio**
 ```http
@@ -177,7 +177,7 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
 |fee   |string   |Taxa cobrada nesta transação   | 
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
-|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
 
 ***
 
@@ -193,7 +193,7 @@ Todas
 **HTTP Methods**  
 GET    
 
-**Parametros do QueryString**   
+**Parâmetros do QueryString**   
 
 |Nome   |Tipo   |Descricao   |Mandatorio   |   
 |---|---|---|---|
@@ -218,11 +218,11 @@ http://gateway-pub.mydomain.com/api/deposits/aegonpurchaseorder?ticker=btc&email
 
 **Modelo de dados / Resposta**   
 
-|Nome   |Tipo   |Descricao   |   
+|Nome   |Tipo   |Descrição   |   
 |---|---|---|
-|address   |string   |Endereco BTC (ou ticker) para efetuar o deposito   |   
+|address   |string   |Endereço BTC (ou ticker) para efetuar o depósito   |   
 |destTag   |string   |Flag para "Tag Destination", mercados futuros, retorno sempre vazio   |   
-|expired   |string   |Timestamp de expiracao do endereco   |   
-|fee   |string   |Taxa negociada para utilização do gateway.   |   
+|expired   |string   |Timestamp de expiração do endereço   |   
+|fee   |string   |Taxa negociada para utilização do gateway   |   
 
 ***
