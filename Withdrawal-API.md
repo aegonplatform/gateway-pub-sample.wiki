@@ -35,6 +35,11 @@ GET
 |note   |string   |Anotações    |Não   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
 
+**Exemplo de envio**
+```http
+http://gateway-pub.mydomain.com/api/withdrawals/createwithdrawal?ticker=BTC&email=test@test.com&address=2NGZrVvZG92qGYqzTLjCAewvPZ7JE8S8VxE&amount=0.001&destTag=&note=&customer={"name":"Test","lang":"en", "thumbnail":"http://img.images.com/avatar.jpg","joker":{}}
+```
+
 **Exemplo de resposta**    
 
 ```json
