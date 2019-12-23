@@ -31,4 +31,4 @@ Todos os dados recebidos são do formato JSON.
 
 ***
 
-[Depósitos >>](Deposit-API)
+[API de depósito >>](Deposit-API)
