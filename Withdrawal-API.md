@@ -1,4 +1,5 @@
-[Guia do Usuario](User-Guide) | [Web Service API](Web-Service-API)
+[<< Depósitos](Deposit-API) | [Webhook >>]()
+
 ***
 
 # Endpoints para API de Saques
@@ -221,4 +222,7 @@ http://saturn-gateway-pub.aegonplatform.fun/api/withdrawals/gettransactionbyaddr
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
+
 ***
+
+[<< Depósitos](Deposit-API) | [Webhook >>]()
