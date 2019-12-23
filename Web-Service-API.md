@@ -1,4 +1,5 @@
-[User Guide](User-Guide)
+[Depósitos >>](Deposit-API)
+
 ***
 
 # Web Service API    
@@ -34,3 +35,7 @@ Todos os dados recebidos sao do formato JSON.
 |[Depositos](deposit-api)   |API para manipulacao de DEPOSITOS   |GET   |/deposits   |
 |[Saques](Withdrawal-API)   |API para manipulacao de SAQUES   |GET   |/withdrawals   |
 |[WebHooks](webhook-api)   |API para manipulacao de WEBHOOKS   |GET   |/webhooks   |
+
+***
+
+[Depósitos >>](Deposit-API)
