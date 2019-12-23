@@ -9,7 +9,7 @@ Disponibiliza métodos para manipulação de dados referentes a depósitos.
 |[/deposits/getnewaddress](#Novo-endereco-deposito)   |GET   |Solicita novo endereço   |
 |[/deposits/gettransaction/{txid}](#retorna-dados-de-uma-transacao-por-id)   |GET  |Retorna dados de uma transação por ID   |   
 |[/deposits/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transação por endereço   |   
-|[/deposits/aegonpurchaseorder](#)   |GET   |Solicita novo endereço de depósito para adquirir Aegon Cash (créditos)   |
+|[/deposits/aegonpurchaseorder](#)   |GET   |Solicita novo endereço de depósito para adquirir créditos AEGON Cash (AEGON Cash)   |
 
 ## Novo endereço para depósito    
 Solicita novo endereço para depósito.     
@@ -181,8 +181,8 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
 
 ***
 
-## Retorna dados para compra de Créditos AEGON    
-Retorna dados para compra de Créditos AEGON (AEGON Cash).    
+## Retorna dados para compra de créditos AEGON    
+Retorna dados para compra de créditos AEGON (AEGON Cash).    
 
 **Resource URL**   
 `/deposits/aegonpurchaseorder`
