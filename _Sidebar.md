@@ -17,9 +17,9 @@
 - [Usuários](Users)
   
 ## [RESTfull Service API](Web-Service-API)  
-   * [/deposits](Deposit-API)
-   * [/withdrawals](Withdrawal-API)
-   * [/webhooks](WebHook-Examples)
+   * [API de depósito](Deposit-API)
+   * [API de saque](Withdrawal-API)
+   * [Resposta com Webhook](WebHook)
 
 ## [Exemplos](Code-Examples)  
 
