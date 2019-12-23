@@ -35,7 +35,7 @@ GET
 
 **Exemplo de envio**
 ```http
-http://gateway-pub.mydomain.fun/api/deposits/getnewaddress?ticker=BTC&email=test%40test.com&fromMaster=true&customer=%7B%20%22cid%22%3A%22123123123%22%2C%20%22name%22%3A%22nome%20cliente%22%2C%20%22lang%22%3A%22en%22%2C%20%22thumbnail%22%3A%22http%3A%2F%2Fimg.images.com%2Favatar.jpg%22%2C%20%22joker%22%3A%7B%7D%20%7D
+http://gateway-pub.mydomain.fun/api/deposits/getnewaddress?ticker=BTC&email=test@test.com&fromMaster=true&customer={"name":"Test","lang":"en", "thumbnail":"http://img.images.com/avatar.jpg","joker":{}}
 ```
 
 **Exemplo de resposta**    
@@ -96,8 +96,11 @@ http://gateway-pub.mydomain.com/api/deposits/gettransaction/ee0e5bbb6f761f64c726
   "created": 1576519822033,
   "finished": 1576520716660,
   "customer": {
-    "email": "admin@aegonplatform.com",
+    "email": "test@test.com",
+    "name": "Test",
     "lang": "en",
+    "thumbnail": "http://img.images.com/avatar.jpg",
+    "joker": {}
   }
 }
 ```
@@ -158,8 +161,11 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
   "created": 1576519822033,
   "finished": 1576520716660,
   "customer": {
-    "email": "admin@aegonplatform.com",
+    "email": "test@test.com",
+    "name": "Test",
     "lang": "en",
+    "thumbnail": "http://img.images.com/avatar.jpg",
+    "joker": {}
   }
 }
 ```
@@ -203,7 +209,7 @@ GET
 
 **Exemplo de envio**
 ```http
-http://gateway-pub.mydomain.com/api/deposits/aegonpurchaseorder?ticker=btc&email=test%40test.com
+http://gateway-pub.mydomain.com/api/deposits/aegonpurchaseorder?ticker=btc&email=test@test.com
 ```
 
 **Exemplo de resposta**    
