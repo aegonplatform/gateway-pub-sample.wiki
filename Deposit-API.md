@@ -12,6 +12,8 @@ Disponibiliza métodos para manipulação de dados referentes a depósitos.
 |[/deposits/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transação por endereço   |   
 |[/deposits/aegonpurchaseorder](#)   |GET   |Solicita novo endereço de depósito para adquirir créditos AEGON (AEGON Cash)   |
 
+Veja alguns [classes para seu projeto e exemplos de código](https://github.com/aegonplatform/gateway-pub-sample) em sua linguagem de programação.
+
 ## Novo endereço para depósito    
 Solicita novo endereço para depósito.     
 
