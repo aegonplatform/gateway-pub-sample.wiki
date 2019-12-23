@@ -17,7 +17,7 @@ Cria nova solicitação de saque.
 **Resource URL**   
 `/withdrawals/createwithdrawal`
 
-**Versão API**  
+**Available Version**  
 Todas     
 
 **HTTP Methods**  
