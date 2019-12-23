@@ -9,7 +9,7 @@ Disponibiliza métodos para manipulação de dados referentes a depósitos.
 |[/deposits/getnewaddress](#Novo-endereco-deposito)   |GET   |Solicita novo endereço   |
 |[/deposits/gettransaction/{txid}](#retorna-dados-de-uma-transacao-por-id)   |GET  |Retorna dados de uma transação por ID   |   
 |[/deposits/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transação por endereço   |   
-|[/deposits/aegonpurchaseorder](#)   |GET   |Solicita novo endereço de depósito para adquirir créditos AEGON Cash (AEGON Cash)   |
+|[/deposits/aegonpurchaseorder](#)   |GET   |Solicita novo endereço de depósito para adquirir créditos AEGON (AEGON Cash)   |
 
 ## Novo endereço para depósito    
 Solicita novo endereço para depósito.     
