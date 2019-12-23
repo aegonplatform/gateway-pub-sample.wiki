@@ -15,7 +15,7 @@ Lista de endpoints disponíveis: `http://gateway-pub.mydomain.com/explorer`
 
 > **Assinatura de Request:** A comunicação com a API do Aegon Gateway utiliza uma assinatura criada por meio de um par de chaves secretas e de acesso, onde você irá calcular o ```payload``` e o Aegon Gateway fará o mesmo, garantindo que a mensagem/request enviada por você seja calculada e identificada pelo Aegon Gateway, evitando que algum indivíduo tente se passar por você.
 
-> **Obs:** Se você está enviando data via linha de comando (como curl, por exemplo), tenha certeza de enviar a string entre aspas simples.
+> **Obs:** Se você está enviando dados via linha de comando (como curl, por exemplo), tenha certeza de enviar a string entre aspas simples.
 
 ### Respostas/Responses   
 Todos os dados recebidos são do formato JSON. 
