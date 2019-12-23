@@ -1,11 +1,10 @@
 # Web Service API    
-Nossa plataforma oferece servicos RESTful para acesso rapido, facil e seguro aos dados da Aegon Gateway. Voce pode usar estas APIs para interagir e gerenciar conteudos dentro do Aegon Gateway. 
+Nossa plataforma oferece serviços RESTfull para acesso rápido, fácil e seguro aos dados da Aegon Gateway. Você pode usar estas API(s) para interagir e gerenciar conteúdos dentro do Aegon Gateway. 
 
-### Solicitacoes/Requests    
-Baseados em principios simples de REST, nossos servicoes de API recebem e retornam metadados em formato JSON.
+### Solicitações/Requests    
+Baseados em princípios simples de REST, nossos serviços de API recebem e retornam metadados em formato JSON.
 
-Lista de endpoints disponiveis: `http://<base_url>/explorer` 
-
+Lista de endpoints disponíveis: `http://gateway-pub.mydomain.com/explorer` 
 
 |Verb   |Description   |
 |---|---|
@@ -14,23 +13,21 @@ Lista de endpoints disponiveis: `http://<base_url>/explorer`
 |PUT   |Usado para modificar dados existentes   |
 |DELETE   |Usado para apagar dados   |      
 
-> **Assinatura de Request:** A comunicacao com a API do AegonGateway utiliza uma assinatura criada por meio de um par de chaves secretas e de acesso, onde voce ira calcular o ```payload``` e o GatewayPlatform fara o mesmo, garantindo que a mensagem/request enviada por voce seja calculada e identica ao que o Gateway calculara, evitando que algum individuo tente se passar por voce.
+> **Assinatura de Request:** A comunicação com a API do Aegon Gateway utiliza uma assinatura criada por meio de um par de chaves secretas e de acesso, onde você irá calcular o ```payload``` e o Aegon Gateway fará o mesmo, garantindo que a mensagem/request enviada por você seja calculada e identificada pelo Aegon Gateway, evitando que algum indivíduo tente se passar por você.
 
-> **Obs:** Se voce esta enviando data via linha de comando (como curl, por exemplo), tenha certeza de enviar a string entre aspas simples.
-
+> **Obs:** Se você está enviando data via linha de comando (como curl, por exemplo), tenha certeza de enviar a string entre aspas simples.
 
 ### Respostas/Responses   
-Todos os dados recebidos sao do formato JSON. 
+Todos os dados recebidos são do formato JSON. 
 
-> **Obs:** Erro ```401``` normalmente indica um token expirado ou invalido. 
+> **Obs:** Erro ```401``` normalmente indica um token expirado ou inválido. 
 
 ## Web Service API Reference    
 
-| Recurso  | Descricao  | HTTPS Method  | Endpoint  |
+| Recurso  | Descrição  | HTTPS Method  | Endpoint  |
 |---|---|---|---|
-|[Depositos](deposit-api)   |API para manipulacao de DEPOSITOS   |GET   |/deposits   |
-|[Saques](Withdrawal-API)   |API para manipulacao de SAQUES   |GET   |/withdrawals   |
-|[WebHooks](webhook-api)   |API para manipulacao de WEBHOOKS   |GET   |/webhooks   |
+|[Depositos](Deposit-api)   |API para manipulação de DEPÓSITOS   |GET   |/deposits   |
+|[Saques](Withdrawal-API)   |API para manipulação de SAQUES   |GET   |/withdrawals   |
 
 ***
 
