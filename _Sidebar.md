@@ -16,7 +16,7 @@
 - [Segurança](Security)    
 - [Usuários](Users)
   
-## [Restful Service API](Web-Service-API)  
+## [RESTfull Service API](Web-Service-API)  
    * [/deposits](Deposit-API)
    * [/withdrawals](Withdrawal-API)
    * [/webhooks](WebHook-Examples)
