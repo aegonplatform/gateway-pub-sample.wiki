@@ -1,4 +1,4 @@
-[<< Web Service API](Web-Service-API) | [Saques >>](Withdrawal-API)
+[<< Web Service API](Web-Service-API) | [API de saque >>](Withdrawal-API)
 
 ***
 
@@ -228,4 +228,4 @@ http://gateway-pub.mydomain.com/api/deposits/aegonpurchaseorder?ticker=btc&email
 
 ***
 
-[<< Web Service API](Web-Service-API) | [Saques >>](Withdrawal-API)
+[<< Web Service API](Web-Service-API) | [API de saque >>](Withdrawal-API)
