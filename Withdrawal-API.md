@@ -2,38 +2,38 @@
 
 ***
 
-# Endpoints para API de Saques
-Disponibiliza metodos para manipulacao de dados referentes a saques.
+# API de saque
+Disponibiliza métodos para manipulação de dados referentes a saques.
 
-|Endpoint   |Metodo   |Descricao   |
+|Endpoint   |Método   |Descrição   |
 |---|---|---|
-|[/withdrawals/createwithdrawal](#nova-solicitacao-de-saque)   |GET   |Cria nova solicitacao de saque   |
-|[/withdrawals/gettransaction/{txid}](#retorna-dados-de-uma-transacao-por-id)   |GET  |Retorna dados de uma transacao por ID   |   
-|[/withdrawals/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transacao por endereco de deposito   |   
+|[/withdrawals/createwithdrawal](#nova-solicitacao-de-saque)   |GET   |Cria nova solicitação de saque   |
+|[/withdrawals/gettransaction/{txid}](#retorna-dados-de-uma-transacao-por-id)   |GET  |Retorna dados de uma transação por ID   |   
+|[/withdrawals/gettransactionbyaddress/{address}](#retorna-dados-de-uma-transacao-por-endereço-address)  |GET  |Retorna dados de uma transação por endereço de depósito   |   
 
-## Nova solicitacao de saque    
-Cria nova solicitacao de saque.     
+## Nova solicitação de saque    
+Cria nova solicitação de saque.     
 
 **Resource URL**   
 `/withdrawals/createwithdrawal`
 
-**Versao API**  
+**Versão API**  
 Todas     
 
 **HTTP Methods**  
 GET
 
-**Parametros QueryString**   
+**Parâmetros QueryString**   
 
-|Nome   |Tipo   |Descricao   |Mandatorio   |   
+|Nome   |Tipo   |Descrição   |Mandatório   |   
 |---|---|---|---|
 |ticker   |string   |Ticker da Moeda, ex: BTC   |Sim   |   
 |email   |string   |Email da pessoa solicitando o saque   | Sim   |   
-|address   |string   |Endereco do ticker da moeda que recebera o montante   |Sim   |   
-|amount   |string   |Valor na moeda (ex: BTC) solicitado.   |Sim   |   
+|address   |string   |Endereço do ticker da moeda que receberá o montante   |Sim   |   
+|amount   |string   |Valor na moeda (ex: BTC) solicitado   |Sim   |   
 |destTag   |string   |DestTag caso o destino possua e exija esta informação   | Nao   |   
-|note   |string   |Anotacoes    |Nao   |   
-|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
+|note   |string   |Anotações    |Nao   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
 
 **Exemplo de resposta**    
 
