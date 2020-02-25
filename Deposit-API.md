@@ -34,6 +34,7 @@ GET
 |email   |string   |Email da pessoa que está solicitando endereço   |Sim   |   
 |fromMaster   |string   |Buscar novo endereco da conta master do Gateway   |Nao   |   
 |customer   |json/string   |Informações detalhadas do cliente   |Nao   |   
+|referenceId   |string   |ID de referência da aplicação cliente   |Nao   |   
 
 **Exemplo de envio**
 ```http
@@ -103,6 +104,9 @@ http://gateway-pub.mydomain.com/api/deposits/gettransaction/ee0e5bbb6f761f64c726
     "lang": "en",
     "thumbnail": "http://img.images.com/avatar.jpg",
     "joker": {}
+  },
+  "joker": {
+    "referenceId": "1"
   }
 }
 ```
@@ -121,7 +125,8 @@ http://gateway-pub.mydomain.com/api/deposits/gettransaction/ee0e5bbb6f761f64c726
 |fee   |string   |Taxa da blockchain cobrada nesta transação   |   
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
-|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |     
+|joker   |string   |Objeto JSON com dados extras como ID de referência da aplicação cliente   |Nao   | 
 
 ***
 
@@ -168,6 +173,9 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
     "lang": "en",
     "thumbnail": "http://img.images.com/avatar.jpg",
     "joker": {}
+  },
+  "joker": {
+    "referenceId": "1"
   }
 }
 ```
@@ -186,7 +194,8 @@ http://gateway-pub.mydomain.com/api/deposits/gettransactionbyaddress/mhQXSiDjNWu
 |fee   |string   |Taxa da blockchain cobrada nesta transação   | 
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
-|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |  
+|joker   |string   |Objeto JSON com dados extras como ID de referência da aplicação cliente   |Nao   |  
 
 ***
 
