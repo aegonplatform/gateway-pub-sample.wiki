@@ -36,7 +36,6 @@ GET
 |destTag   |string   |DestTag caso o destino possua e exija esta informação   | Não   |   
 |note   |string   |Anotações    |Não   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
-|joker   |string   |Objeto JSON com dados extras como ID de referência da aplicação cliente   |Nao   | 
 
 **Exemplo de envio**
 ```http
@@ -107,6 +106,9 @@ http://gateway-pub.mydomain.com/api/withdrawals/gettransaction/ee0e5bbb6f761f64c
     "lang": "en",
     "thumbnail": "http://img.images.com/avatar.jpg",
     "joker": {}
+  },
+  "joker": {
+    "referenceId": "1"
   }
 }
 ```
@@ -177,6 +179,9 @@ http://gateway-pub.mydomain.com/api/withdrawals/gettransactionbyaddress/mhQXSiDj
     "lang": "en",
     "thumbnail": "http://img.images.com/avatar.jpg",
     "joker": {}
+  },
+  "joker": {
+    "referenceId": "1"
   }
 }
 ```
