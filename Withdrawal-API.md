@@ -36,6 +36,7 @@ GET
 |destTag   |string   |DestTag caso o destino possua e exija esta informação   | Não   |   
 |note   |string   |Anotações    |Não   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
+|joker   |string   |Objeto JSON com dados extras como ID de referência da aplicação cliente   |Nao   | 
 
 **Exemplo de envio**
 ```http
@@ -127,7 +128,8 @@ http://gateway-pub.mydomain.com/api/withdrawals/gettransaction/ee0e5bbb6f761f64c
 |scheduling   |string   |Timestamp agendado para pagamento pelo gateway   |   
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
-|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |   
+|customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação   |  
+|joker   |string   |Objeto JSON com dados extras como ID de referência da aplicação cliente   |Nao   |  
 
 ***
 
@@ -197,6 +199,7 @@ http://gateway-pub.mydomain.com/api/withdrawals/gettransactionbyaddress/mhQXSiDj
 |created   |string   |Timestamp da criação da transação no gateway   |   
 |finished   |string   |Timestamp de quando a transação foi dada como finalizada no gateway   |   
 |customer   |json/string   |Objeto JSON com os dados do cliente associados a esta transação.   |   
+|joker   |string   |Objeto JSON com dados extras como ID de referência da aplicação cliente   |Nao   | 
 
 ***
 
